@@ -34,3 +34,7 @@ optuna/
 data/qubit/*.npy
 
 qubit/
+# Jet classification case study: keep its results and selected weights
+!jet_classification/results/
+!jet_classification/results/**
+!jet_classification/synthesis/**/*.keras

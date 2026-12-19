@@ -1,0 +1,502 @@
+trial,state,val_acc,avg_resource,clock_cycles,bops,units,acts,num_layers,learning_rate,dropout_rate,batchnorm,LUT (%),FF (%),BRAM (%),DSP (%),hidden_units_1,hidden_units_2,hidden_units_3,hidden_units_4,hidden_units_5,hidden_units_6,hidden_units_7,hidden_units_8,activation_1,activation_2,activation_3,activation_4,activation_5,activation_6,activation_7,activation_8,test_acc,l1_coeff
+Baseline,TrialState.COMPLETE,0.6375622749328613,7.1000000000000005,183.74,25916,"[120, 60, 32, 64, 64, 64, 32, 44]","[""relu"", ""relu"", ""relu"", ""relu"", ""relu"", ""relu"", ""relu"", ""relu""]",8,0.0013,0.0,False,22.51,0.36,5.53,0.0,120,60,32,64,64.0,64.0,32.0,44.0,relu,relu,relu,relu,relu,relu,relu,relu,0.6386026740074158,
+0,TrialState.COMPLETE,0.6093868017196655,,,13760,"[64, 60, 32, 64, 64]","[""relu"", ""sigmoid"", ""sigmoid"", ""relu"", ""tanh""]",5,0.002,0.05,True,,,,,64,60,32,64,64.0,,,,relu,sigmoid,sigmoid,relu,tanh,,,,,1e-4
+1,TrialState.COMPLETE,0.6208500266075134,,,13984,"[128, 64, 16, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""relu""]",5,0.0015,0.0,True,,,,,128,64,16,32,32.0,,,,relu,tanh,tanh,sigmoid,relu,,,,,1e-5
+2,TrialState.COMPLETE,0.604803204536438,,,5440,"[64, 32, 16, 64]","[""tanh"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,64,32,16,64,,,,,tanh,tanh,tanh,tanh,,,,,,1e-4
+3,TrialState.COMPLETE,0.609037458896637,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.1,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+4,TrialState.COMPLETE,0.6158088445663452,,,14208,"[120, 32, 32, 32, 32, 64, 16, 64]","[""relu"", ""sigmoid"", ""relu"", ""relu"", ""tanh"", ""tanh"", ""tanh"", ""relu""]",8,0.0015,0.1,False,,,,,120,32,32,32,32.0,64.0,16.0,64.0,relu,sigmoid,relu,relu,tanh,tanh,tanh,relu,,1e-6
+5,TrialState.COMPLETE,0.6231293082237244,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+6,TrialState.COMPLETE,0.5868431329727173,,,13056,"[128, 60, 16, 64]","[""tanh"", ""tanh"", ""sigmoid"", ""tanh""]",4,0.002,0.0,True,,,,,128,60,16,64,,,,,tanh,tanh,sigmoid,tanh,,,,,,1e-4
+7,TrialState.COMPLETE,0.5924249887466431,,,14880,"[128, 60, 32, 32, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""sigmoid"", ""relu""]",5,0.0015,0.05,True,,,,,128,60,32,32,32.0,,,,sigmoid,tanh,tanh,sigmoid,relu,,,,,1e-5
+8,TrialState.COMPLETE,0.5946211218833923,,,15008,"[64, 64, 16, 64, 64, 32, 32]","[""tanh"", ""tanh"", ""relu"", ""sigmoid"", ""tanh"", ""tanh"", ""relu""]",7,0.002,0.1,True,,,,,64,64,16,64,64.0,32.0,32.0,,tanh,tanh,relu,sigmoid,tanh,tanh,relu,,,1e-4
+9,TrialState.COMPLETE,0.6111670136451721,,,10400,"[64, 64, 16, 32, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""tanh"", ""sigmoid"", ""relu"", ""tanh""]",7,0.0015,0.1,False,,,,,64,64,16,32,32.0,32.0,32.0,,relu,tanh,relu,tanh,sigmoid,relu,tanh,,,1e-6
+10,TrialState.COMPLETE,0.6234371066093445,,,17152,"[128, 60, 16, 64, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh"", ""tanh""]",5,0.0015,0.0,True,,,,,128,60,16,64,64.0,,,,relu,tanh,tanh,tanh,tanh,,,,,1e-4
+11,TrialState.COMPLETE,0.5853707194328308,,,13392,"[64, 64, 32, 64, 32, 32, 16]","[""sigmoid"", ""relu"", ""relu"", ""sigmoid"", ""sigmoid"", ""relu"", ""sigmoid""]",7,0.0015,0.0,False,,,,,64,64,32,64,32.0,32.0,16.0,,sigmoid,relu,relu,sigmoid,sigmoid,relu,sigmoid,,,1e-6
+12,TrialState.COMPLETE,0.6245352029800415,,,13184,"[120, 60, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.1,True,,,,,120,60,32,32,,,,,relu,tanh,tanh,tanh,,,,,,1e-5
+13,TrialState.COMPLETE,0.6161249876022339,,,17728,"[128, 64, 16, 64, 64]","[""relu"", ""sigmoid"", ""relu"", ""relu"", ""tanh""]",5,0.001,0.0,False,,,,,128,64,16,64,64.0,,,,relu,sigmoid,relu,relu,tanh,,,,,1e-4
+14,TrialState.COMPLETE,0.6074652075767517,,,13472,"[128, 32, 32, 32, 64, 32]","[""sigmoid"", ""sigmoid"", ""tanh"", ""sigmoid"", ""sigmoid"", ""relu""]",6,0.0015,0.0,True,,,,,128,32,32,32,64.0,32.0,,,sigmoid,sigmoid,tanh,sigmoid,sigmoid,relu,,,,1e-5
+15,TrialState.COMPLETE,0.5880576372146606,,,12000,"[120, 32, 16, 32, 64, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""tanh"", ""relu"", ""relu""]",6,0.0015,0.05,True,,,,,120,32,16,32,64.0,32.0,,,sigmoid,tanh,tanh,tanh,relu,relu,,,,0.0
+16,TrialState.COMPLETE,0.6134546995162964,,,5792,"[64, 32, 32, 32]","[""relu"", ""sigmoid"", ""sigmoid"", ""relu""]",4,0.002,0.1,False,,,,,64,32,32,32,,,,,relu,sigmoid,sigmoid,relu,,,,,,1e-6
+17,TrialState.COMPLETE,0.6078562140464783,,,13056,"[128, 60, 16, 64]","[""sigmoid"", ""relu"", ""sigmoid"", ""relu""]",4,0.0015,0.05,True,,,,,128,60,16,64,,,,,sigmoid,relu,sigmoid,relu,,,,,,1e-6
+18,TrialState.COMPLETE,0.594271719455719,,,14496,"[128, 64, 32, 32]","[""relu"", ""sigmoid"", ""tanh"", ""sigmoid""]",4,0.002,0.1,False,,,,,128,64,32,32,,,,,relu,sigmoid,tanh,sigmoid,,,,,,1e-4
+19,TrialState.COMPLETE,0.6184292435646057,,,10688,"[64, 60, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid""]",5,0.0015,0.0,True,,,,,64,60,32,32,64.0,,,,relu,tanh,tanh,relu,sigmoid,,,,,0.0
+20,TrialState.COMPLETE,0.5857284069061279,,,16784,"[120, 64, 16, 32, 64, 32, 16]","[""sigmoid"", ""sigmoid"", ""relu"", ""relu"", ""tanh"", ""tanh"", ""tanh""]",7,0.0015,0.1,False,,,,,120,64,16,32,64.0,32.0,16.0,,sigmoid,sigmoid,relu,relu,tanh,tanh,tanh,,,1e-6
+21,TrialState.COMPLETE,0.6096946001052856,,,5792,"[64, 32, 32, 32]","[""relu"", ""sigmoid"", ""relu"", ""relu""]",4,0.0015,0.1,False,,,,,64,32,32,32,,,,,relu,sigmoid,relu,relu,,,,,,1e-6
+22,TrialState.COMPLETE,0.5930821895599365,,,18368,"[120, 60, 16, 64, 64, 32]","[""sigmoid"", ""relu"", ""tanh"", ""relu"", ""tanh"", ""tanh""]",6,0.0015,0.05,False,,,,,120,60,16,64,64.0,32.0,,,sigmoid,relu,tanh,relu,tanh,tanh,,,,1e-6
+23,TrialState.COMPLETE,0.616815447807312,,,11424,"[128, 32, 16, 32, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""tanh"", ""relu"", ""tanh"", ""sigmoid""]",7,0.0015,0.1,True,,,,,128,32,16,32,32.0,32.0,32.0,,relu,tanh,relu,tanh,relu,tanh,sigmoid,,,1e-5
+24,TrialState.COMPLETE,0.6086214780807495,,,13792,"[120, 64, 32, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.05,False,,,,,120,64,32,32,,,,,sigmoid,tanh,tanh,tanh,,,,,,0.0
+25,TrialState.COMPLETE,0.5785577297210693,,,5792,"[64, 32, 32, 32]","[""sigmoid"", ""sigmoid"", ""sigmoid"", ""relu""]",4,0.002,0.1,False,,,,,64,32,32,32,,,,,sigmoid,sigmoid,sigmoid,relu,,,,,,1e-6
+26,TrialState.COMPLETE,0.6256498694419861,,,13184,"[120, 60, 32, 32]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.1,True,,,,,120,60,32,32,,,,,relu,sigmoid,tanh,relu,,,,,,1e-5
+27,TrialState.COMPLETE,0.6272803544998169,,,18144,"[120, 32, 32, 32, 64, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid"", ""relu"", ""tanh"", ""tanh""]",8,0.0015,0.0,True,,,,,120,32,32,32,64.0,64.0,32.0,32.0,relu,tanh,tanh,relu,sigmoid,relu,tanh,tanh,,1e-4
+28,TrialState.COMPLETE,0.6321967244148254,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+29,TrialState.COMPLETE,0.6158421635627747,,,16704,"[128, 64, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""relu""]",5,0.0015,0.0,True,,,,,128,64,32,32,64.0,,,,relu,tanh,tanh,sigmoid,relu,,,,,1e-5
+30,TrialState.COMPLETE,0.5607556700706482,,,5440,"[64, 32, 16, 64]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.1,False,,,,,64,32,16,64,,,,,tanh,tanh,tanh,relu,,,,,,1e-6
+31,TrialState.COMPLETE,0.6171481609344482,,,9216,"[64, 60, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh"", ""sigmoid""]",5,0.002,0.05,True,,,,,64,60,16,32,64.0,,,,relu,tanh,tanh,tanh,sigmoid,,,,,0.0
+32,TrialState.COMPLETE,0.6153180599212646,,,17728,"[128, 64, 16, 64, 64]","[""sigmoid"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.0015,0.0,True,,,,,128,64,16,64,64.0,,,,sigmoid,tanh,tanh,relu,tanh,,,,,1e-6
+33,TrialState.COMPLETE,0.6195523142814636,,,7008,"[64, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,60,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+34,TrialState.COMPLETE,0.6103101968765259,,,13632,"[128, 64, 16, 64]","[""sigmoid"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,64,16,64,,,,,sigmoid,tanh,tanh,relu,,,,,,1e-6
+35,TrialState.COMPLETE,0.6213574409484863,,,15168,"[128, 64, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""relu""]",5,0.0015,0.0,True,,,,,128,64,16,32,64.0,,,,relu,tanh,tanh,sigmoid,relu,,,,,1e-5
+36,TrialState.COMPLETE,0.6206087470054626,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,True,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+37,TrialState.COMPLETE,0.6303166747093201,,,12384,"[128, 60, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""tanh""]",4,0.001,0.05,True,,,,,128,60,16,32,,,,,relu,relu,sigmoid,tanh,,,,,,1e-6
+38,TrialState.COMPLETE,0.5907196402549744,,,18080,"[64, 64, 16, 64, 64, 64, 32]","[""tanh"", ""tanh"", ""relu"", ""sigmoid"", ""relu"", ""tanh"", ""sigmoid""]",7,0.002,0.1,True,,,,,64,64,16,64,64.0,64.0,32.0,,tanh,tanh,relu,sigmoid,relu,tanh,sigmoid,,,1e-6
+39,TrialState.COMPLETE,0.6190780997276306,,,13632,"[64, 32, 16, 64, 64, 64]","[""relu"", ""sigmoid"", ""tanh"", ""sigmoid"", ""relu"", ""tanh""]",6,0.0015,0.0,True,,,,,64,32,16,64,64.0,64.0,,,relu,sigmoid,tanh,sigmoid,relu,tanh,,,,1e-5
+40,TrialState.COMPLETE,0.5875003337860107,,,4768,"[64, 32, 16, 32]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.1,True,,,,,64,32,16,32,,,,,tanh,tanh,tanh,relu,,,,,,1e-4
+41,TrialState.COMPLETE,0.6232125163078308,,,14720,"[120, 32, 32, 64, 32, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""relu"", ""tanh"", ""relu"", ""relu""]",8,0.0015,0.0,True,,,,,120,32,32,64,32.0,32.0,16.0,64.0,relu,tanh,tanh,relu,relu,tanh,relu,relu,,1e-4
+42,TrialState.COMPLETE,0.6188784837722778,,,5792,"[64, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,True,,,,,64,32,32,32,,,,,tanh,tanh,tanh,sigmoid,,,,,,0.0
+43,TrialState.COMPLETE,0.5994875431060791,,,11072,"[64, 32, 32, 32, 32, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid"", ""sigmoid"", ""relu"", ""relu""]",8,0.002,0.1,False,,,,,64,32,32,32,32.0,32.0,32.0,64.0,relu,tanh,tanh,relu,sigmoid,sigmoid,relu,relu,,1e-6
+44,TrialState.COMPLETE,0.6249344944953918,,,14368,"[120, 60, 32, 64]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,120,60,32,64,,,,,relu,sigmoid,tanh,relu,,,,,,1e-5
+45,TrialState.COMPLETE,0.6273053288459778,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+46,TrialState.COMPLETE,0.6263569593429565,,,12384,"[128, 60, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""tanh""]",4,0.0015,0.05,True,,,,,128,60,16,32,,,,,relu,relu,sigmoid,tanh,,,,,,1e-4
+47,TrialState.COMPLETE,0.6364309191703796,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+48,TrialState.COMPLETE,0.5981066823005676,,,15648,"[64, 60, 32, 64, 64, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh"", ""tanh"", ""relu""]",6,0.002,0.1,True,,,,,64,60,32,64,64.0,32.0,,,relu,tanh,tanh,tanh,tanh,relu,,,,0.0
+49,TrialState.COMPLETE,0.6199765205383301,,,5792,"[64, 32, 16, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid""]",5,0.001,0.0,True,,,,,64,32,16,32,32.0,,,,relu,tanh,tanh,relu,sigmoid,,,,,0.0
+50,TrialState.COMPLETE,0.6302834153175354,,,8000,"[64, 32, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu"", ""relu""]",5,0.0015,0.0,False,,,,,64,32,32,32,64.0,,,,relu,tanh,relu,relu,relu,,,,,0.0
+51,TrialState.COMPLETE,0.5973746180534363,,,7904,"[120, 32, 16, 32]","[""sigmoid"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.05,True,,,,,120,32,16,32,,,,,sigmoid,relu,tanh,relu,,,,,,0.0
+52,TrialState.COMPLETE,0.6213657855987549,,,6816,"[64, 32, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.001,0.0,True,,,,,64,32,32,32,32.0,,,,relu,tanh,tanh,relu,tanh,,,,,1e-4
+53,TrialState.COMPLETE,0.6210829019546509,,,4768,"[64, 32, 16, 32]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,sigmoid,tanh,relu,,,,,,1e-6
+54,TrialState.COMPLETE,0.6179468035697937,,,10688,"[64, 60, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.001,0.0,True,,,,,64,60,32,32,64.0,,,,relu,tanh,tanh,relu,tanh,,,,,0.0
+55,TrialState.COMPLETE,0.6064336895942688,,,15520,"[64, 64, 16, 32, 64, 64, 32]","[""tanh"", ""tanh"", ""tanh"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",7,0.0015,0.0,True,,,,,64,64,16,32,64.0,64.0,32.0,,tanh,tanh,tanh,tanh,tanh,relu,tanh,,,1e-4
+56,TrialState.COMPLETE,0.576536238193512,,,9888,"[64, 32, 16, 32, 64, 32, 32]","[""sigmoid"", ""tanh"", ""sigmoid"", ""tanh"", ""relu"", ""tanh"", ""tanh""]",7,0.002,0.1,True,,,,,64,32,16,32,64.0,32.0,32.0,,sigmoid,tanh,sigmoid,tanh,relu,tanh,tanh,,,1e-6
+57,TrialState.COMPLETE,0.626772940158844,,,7008,"[64, 60, 16, 32]","[""relu"", ""relu"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,64,60,16,32,,,,,relu,relu,tanh,tanh,,,,,,0.0
+58,TrialState.COMPLETE,0.5988553166389465,,,4768,"[64, 32, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.05,False,,,,,64,32,16,32,,,,,tanh,relu,tanh,relu,,,,,,0.0
+59,TrialState.COMPLETE,0.6080475449562073,,,9024,"[128, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.1,False,,,,,128,32,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+60,TrialState.COMPLETE,0.6195356249809265,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.05,True,,,,,64,32,16,64,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+61,TrialState.COMPLETE,0.5998619198799133,,,6816,"[64, 32, 16, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid"", ""tanh""]",6,0.002,0.1,True,,,,,64,32,16,32,32.0,32.0,,,tanh,tanh,tanh,sigmoid,sigmoid,tanh,,,,1e-4
+62,TrialState.COMPLETE,0.6001114845275879,,,11712,"[120, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,120,60,16,32,,,,,relu,tanh,tanh,tanh,,,,,,1e-4
+63,TrialState.COMPLETE,0.6256665587425232,,,7008,"[64, 60, 16, 32]","[""relu"", ""sigmoid"", ""relu"", ""relu""]",4,0.002,0.0,True,,,,,64,60,16,32,,,,,relu,sigmoid,relu,relu,,,,,,0.0
+64,TrialState.COMPLETE,0.5788821578025818,,,5440,"[64, 32, 16, 64]","[""sigmoid"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.1,True,,,,,64,32,16,64,,,,,sigmoid,sigmoid,tanh,relu,,,,,,1e-4
+65,TrialState.COMPLETE,0.6109840273857117,,,15072,"[120, 32, 32, 32, 64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid"", ""sigmoid"", ""relu"", ""sigmoid""]",8,0.0015,0.0,True,,,,,120,32,32,32,64.0,32.0,32.0,32.0,relu,tanh,tanh,relu,sigmoid,sigmoid,relu,sigmoid,,1e-6
+66,TrialState.COMPLETE,0.6300338506698608,,,12384,"[128, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,60,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+67,TrialState.COMPLETE,0.6092038154602051,,,6976,"[64, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,64,32,32,64,,,,,relu,tanh,tanh,tanh,,,,,,1e-4
+68,TrialState.COMPLETE,0.6335110664367676,,,9376,"[128, 32, 16, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid""]",5,0.002,0.0,False,,,,,128,32,16,32,32.0,,,,relu,tanh,tanh,sigmoid,sigmoid,,,,,0.0
+69,TrialState.COMPLETE,0.6284533143043518,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+70,TrialState.COMPLETE,0.6271472573280334,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""sigmoid""]",4,0.002,0.0,True,,,,,64,64,16,32,,,,,relu,relu,sigmoid,sigmoid,,,,,,0.0
+71,TrialState.COMPLETE,0.626440167427063,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.05,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+72,TrialState.COMPLETE,0.6255251169204712,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+73,TrialState.COMPLETE,0.6099857687950134,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-6
+74,TrialState.COMPLETE,0.6193027496337891,,,6976,"[64, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.001,0.0,True,,,,,64,32,32,64,,,,,relu,tanh,tanh,tanh,,,,,,1e-4
+75,TrialState.COMPLETE,0.6205422282218933,,,12368,"[128, 32, 16, 32, 32, 64, 16]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh"", ""relu"", ""sigmoid""]",7,0.002,0.1,False,,,,,128,32,16,32,32.0,64.0,16.0,,relu,tanh,tanh,relu,tanh,relu,sigmoid,,,0.0
+76,TrialState.COMPLETE,0.6221477389335632,,,16284,"[128, 32, 16, 32, 64, 64, 16, 44]","[""relu"", ""relu"", ""tanh"", ""relu"", ""relu"", ""tanh"", ""tanh"", ""sigmoid""]",8,0.0015,0.05,False,,,,,128,32,16,32,64.0,64.0,16.0,44.0,relu,relu,tanh,relu,relu,tanh,tanh,sigmoid,,1e-6
+77,TrialState.COMPLETE,0.6065667867660522,,,8352,"[128, 32, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,128,32,16,32,,,,,tanh,relu,tanh,tanh,,,,,,1e-4
+78,TrialState.COMPLETE,0.5999534130096436,,,4768,"[64, 32, 16, 32]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,tanh,tanh,tanh,relu,,,,,,1e-4
+79,TrialState.COMPLETE,0.6312234401702881,,,9024,"[128, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,32,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+80,TrialState.COMPLETE,0.6300671100616455,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+81,TrialState.COMPLETE,0.6329870223999023,,,11584,"[128, 32, 16, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid"", ""sigmoid""]",6,0.002,0.0,False,,,,,128,32,16,32,32.0,64.0,,,relu,tanh,tanh,sigmoid,sigmoid,sigmoid,,,,0.0
+82,TrialState.COMPLETE,0.6234204769134521,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,1e-4
+83,TrialState.COMPLETE,0.6269060373306274,,,5792,"[64, 32, 16, 32, 32]","[""relu"", ""relu"", ""tanh"", ""relu"", ""sigmoid""]",5,0.001,0.0,False,,,,,64,32,16,32,32.0,,,,relu,relu,tanh,relu,sigmoid,,,,,0.0
+84,TrialState.COMPLETE,0.6385937929153442,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+85,TrialState.COMPLETE,0.6263403296470642,,,6976,"[64, 32, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.002,0.0,True,,,,,64,32,16,32,64.0,,,,relu,tanh,tanh,relu,tanh,,,,,0.0
+86,TrialState.COMPLETE,0.6175724267959595,,,8000,"[64, 32, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""relu""]",5,0.001,0.0,True,,,,,64,32,32,32,64.0,,,,relu,tanh,tanh,relu,relu,,,,,1e-4
+87,TrialState.COMPLETE,0.6373127102851868,,,9024,"[128, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+88,TrialState.COMPLETE,0.6289024949073792,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.002,0.0,True,,,,,128,64,16,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+89,TrialState.COMPLETE,0.6323298215866089,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.001,0.05,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+90,TrialState.COMPLETE,0.6224471926689148,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,1e-4
+91,TrialState.COMPLETE,0.6212992072105408,,,4768,"[64, 32, 16, 32]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.05,True,,,,,64,32,16,32,,,,,relu,sigmoid,tanh,relu,,,,,,0.0
+92,TrialState.COMPLETE,0.6322383284568787,,,7904,"[120, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.05,False,,,,,120,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+93,TrialState.COMPLETE,0.618828535079956,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.001,0.0,True,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,1e-6
+94,TrialState.COMPLETE,0.6277212500572205,,,15168,"[128, 64, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid""]",5,0.0015,0.05,False,,,,,128,64,16,32,64.0,,,,relu,tanh,tanh,sigmoid,sigmoid,,,,,0.0
+95,TrialState.COMPLETE,0.6207917928695679,,,16064,"[128, 60, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.001,0.0,True,,,,,128,60,32,32,64.0,,,,relu,tanh,tanh,relu,tanh,,,,,1e-4
+96,TrialState.COMPLETE,0.617056667804718,,,12384,"[128, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.001,0.05,True,,,,,128,60,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-6
+97,TrialState.COMPLETE,0.6223224401473999,,,4768,"[64, 32, 16, 32]","[""relu"", ""sigmoid"", ""tanh"", ""tanh""]",4,0.0015,0.0,True,,,,,64,32,16,32,,,,,relu,sigmoid,tanh,tanh,,,,,,1e-6
+98,TrialState.COMPLETE,0.607431948184967,,,7008,"[64, 60, 16, 32]","[""relu"", ""relu"", ""tanh"", ""tanh""]",4,0.001,0.1,True,,,,,64,60,16,32,,,,,relu,relu,tanh,tanh,,,,,,0.0
+99,TrialState.COMPLETE,0.6307659149169922,,,10560,"[128, 32, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.002,0.0,False,,,,,128,32,16,32,64.0,,,,relu,tanh,tanh,sigmoid,tanh,,,,,0.0
+100,TrialState.COMPLETE,0.6163995265960693,,,4768,"[64, 32, 16, 32]","[""relu"", ""sigmoid"", ""relu"", ""sigmoid""]",4,0.0015,0.05,False,,,,,64,32,16,32,,,,,relu,sigmoid,relu,sigmoid,,,,,,0.0
+101,TrialState.COMPLETE,0.6240859627723694,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+102,TrialState.COMPLETE,0.6236201524734497,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+103,TrialState.COMPLETE,0.617871880531311,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+104,TrialState.COMPLETE,0.6279125809669495,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""relu""]",4,0.001,0.05,True,,,,,128,32,16,32,,,,,relu,relu,sigmoid,relu,,,,,,0.0
+105,TrialState.COMPLETE,0.6387851238250732,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+106,TrialState.COMPLETE,0.6287195086479187,,,9024,"[128, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+107,TrialState.COMPLETE,0.621008038520813,,,9376,"[128, 32, 16, 32, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid"", ""relu""]",5,0.002,0.05,False,,,,,128,32,16,32,32.0,,,,relu,tanh,sigmoid,sigmoid,relu,,,,,0.0
+108,TrialState.COMPLETE,0.6386603713035583,,,13280,"[120, 64, 16, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu""]",5,0.002,0.0,False,,,,,120,64,16,32,32.0,,,,relu,relu,tanh,sigmoid,relu,,,,,0.0
+109,TrialState.COMPLETE,0.6349002718925476,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+110,TrialState.COMPLETE,0.628303587436676,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.05,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+111,TrialState.COMPLETE,0.622297465801239,,,8480,"[64, 60, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,True,,,,,64,60,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+112,TrialState.COMPLETE,0.6120654344558716,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.002,0.0,True,,,,,64,32,16,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+113,TrialState.COMPLETE,0.6252256631851196,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""relu""]",4,0.0015,0.0,True,,,,,64,32,16,32,,,,,relu,relu,sigmoid,relu,,,,,,0.0
+114,TrialState.COMPLETE,0.6279292106628418,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+115,TrialState.COMPLETE,0.6372295618057251,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+116,TrialState.COMPLETE,0.63435959815979,,,12384,"[128, 60, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,60,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+117,TrialState.COMPLETE,0.6354493498802185,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+118,TrialState.COMPLETE,0.6334778070449829,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+119,TrialState.COMPLETE,0.6206087470054626,,,5792,"[64, 32, 16, 32, 32]","[""tanh"", ""sigmoid"", ""tanh"", ""relu"", ""tanh""]",5,0.002,0.0,False,,,,,64,32,16,32,32.0,,,,tanh,sigmoid,tanh,relu,tanh,,,,,0.0
+120,TrialState.COMPLETE,0.636971652507782,,,17488,"[128, 64, 16, 32, 64, 32, 16]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu"", ""relu"", ""tanh""]",7,0.002,0.0,False,,,,,128,64,16,32,64.0,32.0,16.0,,relu,relu,tanh,sigmoid,relu,relu,tanh,,,0.0
+121,TrialState.COMPLETE,0.6265649795532227,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""relu""]",4,0.001,0.05,False,,,,,128,32,16,32,,,,,relu,relu,sigmoid,relu,,,,,,0.0
+122,TrialState.COMPLETE,0.6168403625488281,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""relu""]",4,0.0015,0.0,True,,,,,64,32,16,32,,,,,relu,relu,sigmoid,relu,,,,,,0.0
+123,TrialState.COMPLETE,0.6303499937057495,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+124,TrialState.COMPLETE,0.6283451318740845,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+125,TrialState.COMPLETE,0.6204257607460022,,,6976,"[64, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+126,TrialState.COMPLETE,0.6398499011993408,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+127,TrialState.COMPLETE,0.6345675587654114,,,13984,"[128, 64, 16, 32, 32]","[""relu"", ""sigmoid"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.002,0.0,False,,,,,128,64,16,32,32.0,,,,relu,sigmoid,tanh,sigmoid,tanh,,,,,0.0
+128,TrialState.COMPLETE,0.6017835140228271,,,5792,"[64, 32, 32, 32]","[""sigmoid"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,sigmoid,relu,tanh,sigmoid,,,,,,0.0
+129,TrialState.COMPLETE,0.619951605796814,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+130,TrialState.COMPLETE,0.6170982718467712,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,1e-4
+131,TrialState.COMPLETE,0.6408981084823608,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+132,TrialState.COMPLETE,0.6203176379203796,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.001,0.0,True,,,,,64,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+133,TrialState.COMPLETE,0.6340101957321167,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.001,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+134,TrialState.COMPLETE,0.6102603077888489,,,13280,"[120, 64, 16, 32, 32]","[""tanh"", ""relu"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.001,0.0,False,,,,,120,64,16,32,32.0,,,,tanh,relu,tanh,sigmoid,tanh,,,,,1e-4
+135,TrialState.COMPLETE,0.6310737133026123,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+136,TrialState.COMPLETE,0.6345259547233582,,,9024,"[128, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+137,TrialState.COMPLETE,0.6375706195831299,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+138,TrialState.COMPLETE,0.6215654015541077,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.0,True,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+139,TrialState.COMPLETE,0.620908260345459,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,1e-4
+140,TrialState.COMPLETE,0.6093951463699341,,,8352,"[128, 32, 16, 32]","[""sigmoid"", ""relu"", ""sigmoid"", ""relu""]",4,0.002,0.05,False,,,,,128,32,16,32,,,,,sigmoid,relu,sigmoid,relu,,,,,,0.0
+141,TrialState.COMPLETE,0.6296095848083496,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+142,TrialState.COMPLETE,0.6296262145042419,,,10688,"[64, 60, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid""]",5,0.0015,0.0,False,,,,,64,60,32,32,64.0,,,,relu,tanh,tanh,sigmoid,sigmoid,,,,,0.0
+143,TrialState.COMPLETE,0.6386852860450745,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""tanh""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,tanh,,,,,,0.0
+144,TrialState.COMPLETE,0.6266814470291138,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-6
+145,TrialState.COMPLETE,0.6237116456031799,,,10048,"[64, 64, 32, 64]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,True,,,,,64,64,32,64,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+146,TrialState.COMPLETE,0.6361813545227051,,,15168,"[128, 64, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh""]",5,0.002,0.0,False,,,,,128,64,16,32,64.0,,,,relu,tanh,tanh,relu,tanh,,,,,0.0
+147,TrialState.COMPLETE,0.626440167427063,,,8480,"[64, 60, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,60,32,32,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+148,TrialState.COMPLETE,0.6223973035812378,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-4
+149,TrialState.COMPLETE,0.6362395882606506,,,8576,"[120, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,120,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+150,TrialState.COMPLETE,0.6319388151168823,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+151,TrialState.COMPLETE,0.6401078104972839,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+152,TrialState.COMPLETE,0.6265316605567932,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,64,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+153,TrialState.COMPLETE,0.6286612749099731,,,5792,"[64, 32, 32, 32]","[""relu"", ""relu"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,relu,relu,relu,relu,,,,,,0.0
+154,TrialState.COMPLETE,0.3520393371582031,,,13632,"[128, 64, 16, 64]","[""sigmoid"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,64,,,,,sigmoid,relu,relu,sigmoid,,,,,,1e-4
+155,TrialState.COMPLETE,0.6281205415725708,,,9536,"[64, 64, 16, 32, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu""]",5,0.002,0.05,False,,,,,64,64,16,32,64.0,,,,relu,relu,tanh,sigmoid,relu,,,,,0.0
+156,TrialState.COMPLETE,0.6372045874595642,,,12256,"[120, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+157,TrialState.COMPLETE,0.6328123211860657,,,12256,"[120, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+158,TrialState.COMPLETE,0.6268394589424133,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.001,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+159,TrialState.COMPLETE,0.6171897649765015,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.1,False,,,,,64,32,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+160,TrialState.COMPLETE,0.6372378468513489,,,15168,"[128, 64, 16, 32, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.0015,0.0,False,,,,,128,64,16,32,64.0,,,,relu,relu,tanh,sigmoid,tanh,,,,,0.0
+161,TrialState.COMPLETE,0.636921763420105,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+162,TrialState.COMPLETE,0.6114249229431152,,,5792,"[64, 32, 32, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,sigmoid,tanh,tanh,relu,,,,,,0.0
+163,TrialState.COMPLETE,0.6252256631851196,,,7904,"[120, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,120,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+164,TrialState.COMPLETE,0.6368801593780518,,,15168,"[128, 64, 16, 32, 64]","[""relu"", ""relu"", ""tanh"", ""tanh"", ""relu""]",5,0.002,0.0,False,,,,,128,64,16,32,64.0,,,,relu,relu,tanh,tanh,relu,,,,,0.0
+165,TrialState.COMPLETE,0.6265898942947388,,,11072,"[64, 64, 32, 32, 64]","[""relu"", ""relu"", ""tanh"", ""relu"", ""relu""]",5,0.0015,0.0,False,,,,,64,64,32,32,64.0,,,,relu,relu,tanh,relu,relu,,,,,0.0
+166,TrialState.COMPLETE,0.6383941769599915,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+167,TrialState.COMPLETE,0.6226385235786438,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+168,TrialState.COMPLETE,0.6332198977470398,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+169,TrialState.COMPLETE,0.639508843421936,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+170,TrialState.COMPLETE,0.6206170916557312,,,8864,"[64, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.1,False,,,,,64,64,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+171,TrialState.COMPLETE,0.6360233426094055,,,8864,"[64, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,64,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+172,TrialState.COMPLETE,0.6298924684524536,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""sigmoid""]",4,0.0015,0.0,True,,,,,128,32,16,32,,,,,relu,relu,sigmoid,sigmoid,,,,,,0.0
+173,TrialState.COMPLETE,0.6376787424087524,,,8576,"[120, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+174,TrialState.COMPLETE,0.6307575702667236,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+175,TrialState.COMPLETE,0.6280623078346252,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+176,TrialState.COMPLETE,0.6351165771484375,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+177,TrialState.COMPLETE,0.6258412003517151,,,12448,"[64, 64, 16, 32, 32, 64, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu"", ""tanh"", ""tanh""]",7,0.002,0.0,False,,,,,64,64,16,32,32.0,64.0,32.0,,relu,relu,tanh,sigmoid,relu,tanh,tanh,,,0.0
+178,TrialState.COMPLETE,0.618013322353363,,,9504,"[64, 60, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""tanh"", ""tanh""]",5,0.002,0.1,False,,,,,64,60,32,32,32.0,,,,relu,relu,tanh,tanh,tanh,,,,,0.0
+179,TrialState.COMPLETE,0.6225802898406982,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+180,TrialState.COMPLETE,0.6374208927154541,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+181,TrialState.COMPLETE,0.63435959815979,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+182,TrialState.COMPLETE,0.6309072971343994,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+183,TrialState.COMPLETE,0.615093469619751,,,8352,"[128, 32, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,tanh,relu,tanh,relu,,,,,,1e-6
+184,TrialState.COMPLETE,0.6324712634086609,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+185,TrialState.COMPLETE,0.6255251169204712,,,8864,"[64, 64, 32, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,64,32,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+186,TrialState.COMPLETE,0.6317724585533142,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+187,TrialState.COMPLETE,0.6340850591659546,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+188,TrialState.COMPLETE,0.6280040740966797,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+189,TrialState.COMPLETE,0.6255916953086853,,,10320,"[64, 32, 32, 64, 32, 32, 16]","[""relu"", ""tanh"", ""relu"", ""relu"", ""sigmoid"", ""tanh"", ""sigmoid""]",7,0.002,0.0,False,,,,,64,32,32,64,32.0,32.0,16.0,,relu,tanh,relu,relu,sigmoid,tanh,sigmoid,,,0.0
+190,TrialState.COMPLETE,0.6244603395462036,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.001,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+191,TrialState.COMPLETE,0.635773777961731,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+192,TrialState.COMPLETE,0.6035470962524414,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,True,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+193,TrialState.COMPLETE,0.631680965423584,,,8000,"[64, 32, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""tanh"", ""relu""]",5,0.0015,0.0,False,,,,,64,32,32,32,64.0,,,,relu,tanh,relu,tanh,relu,,,,,0.0
+194,TrialState.COMPLETE,0.6262987852096558,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+195,TrialState.COMPLETE,0.6389265656471252,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+196,TrialState.COMPLETE,0.6395005583763123,,,13632,"[128, 64, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,1e-5
+197,TrialState.COMPLETE,0.628686249256134,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-5
+198,TrialState.COMPLETE,0.6271222829818726,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+199,TrialState.COMPLETE,0.6341765522956848,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+200,TrialState.COMPLETE,0.6280789375305176,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+201,TrialState.COMPLETE,0.6366721987724304,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+202,TrialState.COMPLETE,0.6273885369300842,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+203,TrialState.COMPLETE,0.6356157064437866,,,20288,"[128, 64, 16, 32, 64, 32, 32, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""tanh"", ""sigmoid"", ""relu"", ""sigmoid""]",8,0.0015,0.0,False,,,,,128,64,16,32,64.0,32.0,32.0,64.0,relu,relu,tanh,sigmoid,tanh,sigmoid,relu,sigmoid,,0.0
+204,TrialState.COMPLETE,0.632013738155365,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+205,TrialState.COMPLETE,0.6283784508705139,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.05,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-5
+206,TrialState.COMPLETE,0.6327291131019592,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+207,TrialState.COMPLETE,0.6328372359275818,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+208,TrialState.COMPLETE,0.633452832698822,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""tanh""]",4,0.002,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,tanh,,,,,,1e-5
+209,TrialState.COMPLETE,0.6232957243919373,,,13792,"[120, 64, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,120,64,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,1e-4
+210,TrialState.COMPLETE,0.6374707818031311,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+211,TrialState.COMPLETE,0.6206753253936768,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,1e-4
+212,TrialState.COMPLETE,0.6333363652229309,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.05,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+213,TrialState.COMPLETE,0.6331201195716858,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+214,TrialState.COMPLETE,0.6283285021781921,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+215,TrialState.COMPLETE,0.6252256631851196,,,7328,"[64, 64, 16, 32]","[""tanh"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,64,16,32,,,,,tanh,relu,relu,sigmoid,,,,,,0.0
+216,TrialState.COMPLETE,0.6371047496795654,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+217,TrialState.COMPLETE,0.6128391027450562,,,5792,"[64, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,tanh,tanh,tanh,relu,,,,,,0.0
+218,TrialState.COMPLETE,0.6390097141265869,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+219,TrialState.COMPLETE,0.6330036520957947,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+220,TrialState.COMPLETE,0.6320053935050964,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+221,TrialState.COMPLETE,0.6210163831710815,,,12448,"[64, 32, 16, 32, 64, 64, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""relu"", ""relu"", ""sigmoid"", ""relu"", ""sigmoid""]",8,0.0015,0.0,False,,,,,64,32,16,32,64.0,64.0,16.0,32.0,relu,tanh,sigmoid,relu,relu,sigmoid,relu,sigmoid,,0.0
+222,TrialState.COMPLETE,0.6302501559257507,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+223,TrialState.COMPLETE,0.6338438391685486,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+224,TrialState.COMPLETE,0.6239944696426392,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+225,TrialState.COMPLETE,0.627588152885437,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+226,TrialState.COMPLETE,0.6166490316390991,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.1,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+227,TrialState.COMPLETE,0.6308075189590454,,,7008,"[64, 60, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,60,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+228,TrialState.COMPLETE,0.63544100522995,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+229,TrialState.COMPLETE,0.636206328868866,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+230,TrialState.COMPLETE,0.6335776448249817,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,1e-6
+231,TrialState.COMPLETE,0.6304997205734253,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+232,TrialState.COMPLETE,0.6331700086593628,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+233,TrialState.COMPLETE,0.6307076811790466,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+234,TrialState.COMPLETE,0.6345425844192505,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+235,TrialState.COMPLETE,0.6326209902763367,,,12960,"[128, 64, 16, 32]","[""relu"", ""sigmoid"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,sigmoid,relu,sigmoid,,,,,,0.0
+236,TrialState.COMPLETE,0.6201595664024353,,,13056,"[128, 60, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,60,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+237,TrialState.COMPLETE,0.6366721987724304,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+238,TrialState.COMPLETE,0.637495756149292,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+239,TrialState.COMPLETE,0.6210413575172424,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+240,TrialState.COMPLETE,0.6314979791641235,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+241,TrialState.COMPLETE,0.6281787753105164,,,9376,"[64, 64, 16, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""relu"", ""sigmoid""]",6,0.002,0.0,False,,,,,64,64,16,32,32.0,32.0,,,relu,tanh,tanh,sigmoid,relu,sigmoid,,,,0.0
+242,TrialState.COMPLETE,0.6293849945068359,,,10560,"[128, 32, 16, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu"", ""tanh""]",5,0.002,0.0,True,,,,,128,32,16,32,64.0,,,,relu,tanh,relu,relu,tanh,,,,,0.0
+243,TrialState.COMPLETE,0.6308740377426147,,,15232,"[120, 32, 32, 32, 64, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid"", ""tanh"", ""sigmoid""]",6,0.002,0.0,True,,,,,120,32,32,32,64.0,64.0,,,relu,tanh,relu,sigmoid,tanh,sigmoid,,,,0.0
+244,TrialState.COMPLETE,0.6313232779502869,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+245,TrialState.COMPLETE,0.6353079080581665,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+246,TrialState.COMPLETE,0.6339935660362244,,,7904,"[120, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+247,TrialState.COMPLETE,0.6394339799880981,,,14496,"[128, 64, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+248,TrialState.COMPLETE,0.6323880553245544,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+249,TrialState.COMPLETE,0.636971652507782,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+250,TrialState.COMPLETE,0.6245102286338806,,,12960,"[128, 64, 16, 32]","[""tanh"", ""relu"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,tanh,relu,relu,relu,,,,,,0.0
+251,TrialState.COMPLETE,0.6309905052185059,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+252,TrialState.COMPLETE,0.6312234401702881,,,8352,"[128, 32, 16, 32]","[""relu"", ""sigmoid"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,16,32,,,,,relu,sigmoid,relu,sigmoid,,,,,,0.0
+253,TrialState.COMPLETE,0.6380198001861572,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+254,TrialState.COMPLETE,0.6248013973236084,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.001,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+255,TrialState.COMPLETE,0.6287527680397034,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,True,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-6
+256,TrialState.COMPLETE,0.6318556666374207,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.05,False,,,,,128,32,32,64,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+257,TrialState.COMPLETE,0.6362395882606506,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+258,TrialState.COMPLETE,0.6336358785629272,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+259,TrialState.COMPLETE,0.6337606310844421,,,8480,"[64, 60, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,64,60,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+260,TrialState.COMPLETE,0.6344178318977356,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.001,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+261,TrialState.COMPLETE,0.6338854432106018,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+262,TrialState.COMPLETE,0.6305080056190491,,,5792,"[64, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+263,TrialState.COMPLETE,0.6307575702667236,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+264,TrialState.COMPLETE,0.6334112286567688,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+265,TrialState.COMPLETE,0.6115996241569519,,,9024,"[128, 32, 16, 64]","[""sigmoid"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,16,64,,,,,sigmoid,tanh,relu,sigmoid,,,,,,0.0
+266,TrialState.COMPLETE,0.6180465817451477,,,10048,"[64, 64, 32, 64]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,64,32,64,,,,,relu,relu,tanh,relu,,,,,,0.0
+267,TrialState.COMPLETE,0.6362146735191345,,,14496,"[128, 64, 32, 32]","[""relu"", ""relu"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,128,64,32,32,,,,,relu,relu,tanh,tanh,,,,,,0.0
+268,TrialState.COMPLETE,0.6273303031921387,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+269,TrialState.COMPLETE,0.6241858005523682,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+270,TrialState.COMPLETE,0.6339020729064941,,,9024,"[128, 32, 16, 64]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,16,64,,,,,relu,tanh,relu,relu,,,,,,0.0
+271,TrialState.COMPLETE,0.6361813545227051,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+272,TrialState.COMPLETE,0.6390014290809631,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+273,TrialState.COMPLETE,0.635391116142273,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,relu,,,,,,0.0
+274,TrialState.COMPLETE,0.6368967890739441,,,14496,"[128, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,128,64,32,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+275,TrialState.COMPLETE,0.6325294971466064,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+276,TrialState.COMPLETE,0.6207418441772461,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+277,TrialState.COMPLETE,0.6249927282333374,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.001,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+278,TrialState.COMPLETE,0.6172729730606079,,,5792,"[64, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,tanh,tanh,tanh,relu,,,,,,0.0
+279,TrialState.COMPLETE,0.6316061019897461,,,16284,"[128, 32, 16, 32, 64, 64, 16, 44]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""sigmoid"", ""relu"", ""relu"", ""sigmoid""]",8,0.0015,0.0,True,,,,,128,32,16,32,64.0,64.0,16.0,44.0,relu,relu,tanh,sigmoid,sigmoid,relu,relu,sigmoid,,1e-5
+280,TrialState.COMPLETE,0.6305995583534241,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+281,TrialState.COMPLETE,0.6272969841957092,,,8000,"[64, 64, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.05,False,,,,,64,64,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+282,TrialState.COMPLETE,0.6338438391685486,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+283,TrialState.COMPLETE,0.6308990120887756,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,True,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+284,TrialState.COMPLETE,0.6312650442123413,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+285,TrialState.COMPLETE,0.6353827714920044,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+286,TrialState.COMPLETE,0.6329703330993652,,,14496,"[128, 64, 32, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,32,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+287,TrialState.COMPLETE,0.6374208927154541,,,12960,"[128, 64, 16, 32]","[""relu"", ""sigmoid"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,sigmoid,relu,relu,,,,,,0.0
+288,TrialState.COMPLETE,0.6178303360939026,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.1,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+289,TrialState.COMPLETE,0.6322466135025024,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,1e-5
+290,TrialState.COMPLETE,0.6150435209274292,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,True,,,,,128,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+291,TrialState.COMPLETE,0.631730854511261,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+292,TrialState.COMPLETE,0.6237698793411255,,,11868,"[64, 64, 16, 32, 32, 32, 32, 44]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""sigmoid"", ""sigmoid"", ""relu"", ""sigmoid""]",8,0.002,0.0,False,,,,,64,64,16,32,32.0,32.0,32.0,44.0,relu,relu,tanh,sigmoid,sigmoid,sigmoid,relu,sigmoid,,0.0
+293,TrialState.COMPLETE,0.60090172290802,,,9376,"[128, 32, 32, 32]","[""sigmoid"", ""relu"", ""tanh"", ""tanh""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,sigmoid,relu,tanh,tanh,,,,,,0.0
+294,TrialState.COMPLETE,0.6319471597671509,,,8000,"[64, 32, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu"", ""relu""]",5,0.002,0.0,False,,,,,64,32,32,32,64.0,,,,relu,tanh,relu,relu,relu,,,,,0.0
+295,TrialState.COMPLETE,0.6199016571044922,,,9116,"[64, 32, 32, 32, 32, 32, 16, 44]","[""tanh"", ""tanh"", ""tanh"", ""relu"", ""relu"", ""sigmoid"", ""relu"", ""relu""]",8,0.002,0.0,False,,,,,64,32,32,32,32.0,32.0,16.0,44.0,tanh,tanh,tanh,relu,relu,sigmoid,relu,relu,,0.0
+296,TrialState.COMPLETE,0.6347838640213013,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+297,TrialState.COMPLETE,0.6333696842193604,,,8576,"[120, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-6
+298,TrialState.COMPLETE,0.5989801287651062,,,12256,"[120, 64, 16, 32]","[""sigmoid"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,64,16,32,,,,,sigmoid,relu,relu,sigmoid,,,,,,1e-5
+299,TrialState.COMPLETE,0.6228215098381042,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+300,TrialState.COMPLETE,0.6246017217636108,,,13472,"[128, 32, 16, 32, 32, 64, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid"", ""sigmoid"", ""tanh"", ""tanh""]",7,0.002,0.05,False,,,,,128,32,16,32,32.0,64.0,32.0,,relu,tanh,relu,sigmoid,sigmoid,tanh,tanh,,,0.0
+301,TrialState.COMPLETE,0.6337356567382812,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+302,TrialState.COMPLETE,0.6260325312614441,,,5792,"[64, 32, 16, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid""]",5,0.002,0.0,False,,,,,64,32,16,32,32.0,,,,relu,tanh,tanh,relu,sigmoid,,,,,0.0
+303,TrialState.COMPLETE,0.6387768387794495,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+304,TrialState.COMPLETE,0.6348254084587097,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+305,TrialState.COMPLETE,0.6298924684524536,,,8480,"[64, 60, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,64,60,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+306,TrialState.COMPLETE,0.629118800163269,,,8928,"[120, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""tanh""]",4,0.0015,0.0,False,,,,,120,32,32,32,,,,,relu,relu,tanh,tanh,,,,,,1e-6
+307,TrialState.COMPLETE,0.6366804838180542,,,13632,"[128, 64, 16, 64]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,64,16,64,,,,,relu,tanh,relu,relu,,,,,,0.0
+308,TrialState.COMPLETE,0.626581609249115,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""sigmoid"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,sigmoid,relu,,,,,,0.0
+309,TrialState.COMPLETE,0.6262654662132263,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+310,TrialState.COMPLETE,0.617680549621582,,,12256,"[120, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""tanh""]",4,0.0015,0.1,False,,,,,120,64,16,32,,,,,relu,tanh,relu,tanh,,,,,,0.0
+311,TrialState.COMPLETE,0.6012677550315857,,,8352,"[128, 32, 16, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.05,False,,,,,128,32,16,32,,,,,sigmoid,tanh,tanh,sigmoid,,,,,,0.0
+312,TrialState.COMPLETE,0.6370548605918884,,,14496,"[128, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+313,TrialState.COMPLETE,0.6264901161193848,,,19036,"[128, 32, 32, 32, 64, 64, 32, 44]","[""relu"", ""relu"", ""relu"", ""sigmoid"", ""tanh"", ""relu"", ""relu"", ""tanh""]",8,0.002,0.0,False,,,,,128,32,32,32,64.0,64.0,32.0,44.0,relu,relu,relu,sigmoid,tanh,relu,relu,tanh,,0.0
+314,TrialState.COMPLETE,0.6238863468170166,,,8928,"[120, 32, 32, 32]","[""tanh"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,tanh,relu,tanh,sigmoid,,,,,,0.0
+315,TrialState.COMPLETE,0.6242856383323669,,,5792,"[64, 32, 32, 32]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,sigmoid,tanh,relu,,,,,,0.0
+316,TrialState.COMPLETE,0.634600818157196,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+317,TrialState.COMPLETE,0.6277878284454346,,,7904,"[120, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,120,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+318,TrialState.COMPLETE,0.6358402967453003,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+319,TrialState.COMPLETE,0.6308407783508301,,,8000,"[64, 32, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid""]",5,0.002,0.0,False,,,,,64,32,32,32,64.0,,,,relu,tanh,tanh,sigmoid,sigmoid,,,,,0.0
+320,TrialState.COMPLETE,0.6354243755340576,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+321,TrialState.COMPLETE,0.6360815763473511,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+322,TrialState.COMPLETE,0.632828950881958,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+323,TrialState.COMPLETE,0.6361813545227051,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+324,TrialState.COMPLETE,0.5946627259254456,,,4768,"[64, 32, 16, 32]","[""sigmoid"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,sigmoid,sigmoid,tanh,relu,,,,,,0.0
+325,TrialState.COMPLETE,0.6342597603797913,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+326,TrialState.COMPLETE,0.6194940805435181,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,1e-6
+327,TrialState.COMPLETE,0.6346257925033569,,,17488,"[128, 64, 16, 32, 64, 32, 16]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu"", ""tanh"", ""tanh""]",7,0.002,0.0,False,,,,,128,64,16,32,64.0,32.0,16.0,,relu,relu,tanh,sigmoid,relu,tanh,tanh,,,0.0
+328,TrialState.COMPLETE,0.62840336561203,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,128,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+329,TrialState.COMPLETE,0.6326126456260681,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+330,TrialState.COMPLETE,0.6341016888618469,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+331,TrialState.COMPLETE,0.639026403427124,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+332,TrialState.COMPLETE,0.6365473866462708,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+333,TrialState.COMPLETE,0.6331450343132019,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+334,TrialState.COMPLETE,0.637978196144104,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+335,TrialState.COMPLETE,0.6287111639976501,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+336,TrialState.COMPLETE,0.6315811276435852,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+337,TrialState.COMPLETE,0.632828950881958,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.05,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+338,TrialState.COMPLETE,0.6191114187240601,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+339,TrialState.COMPLETE,0.6307991743087769,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+340,TrialState.COMPLETE,0.6099109053611755,,,9376,"[128, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,tanh,tanh,tanh,relu,,,,,,0.0
+341,TrialState.COMPLETE,0.6365807056427002,,,14496,"[128, 64, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+342,TrialState.COMPLETE,0.6354160308837891,,,9024,"[128, 32, 16, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,64,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+343,TrialState.COMPLETE,0.6231709122657776,,,13632,"[64, 64, 16, 32, 64, 64]","[""relu"", ""relu"", ""tanh"", ""relu"", ""sigmoid"", ""relu""]",6,0.002,0.0,False,,,,,64,64,16,32,64.0,64.0,,,relu,relu,tanh,relu,sigmoid,relu,,,,0.0
+344,TrialState.COMPLETE,0.6210413575172424,,,9376,"[128, 32, 32, 32]","[""relu"", ""sigmoid"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,sigmoid,tanh,tanh,,,,,,1e-4
+345,TrialState.COMPLETE,0.6337190270423889,,,10560,"[128, 32, 16, 32, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.002,0.0,False,,,,,128,32,16,32,64.0,,,,relu,relu,tanh,sigmoid,tanh,,,,,0.0
+346,TrialState.COMPLETE,0.6168487071990967,,,12960,"[128, 64, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,tanh,relu,tanh,sigmoid,,,,,,0.0
+347,TrialState.COMPLETE,0.6246849298477173,,,7008,"[64, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.001,0.0,False,,,,,64,60,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-5
+348,TrialState.COMPLETE,0.6381112933158875,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,relu,relu,relu,,,,,,0.0
+349,TrialState.COMPLETE,0.5934731364250183,,,4768,"[64, 32, 16, 32]","[""sigmoid"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.05,False,,,,,64,32,16,32,,,,,sigmoid,relu,tanh,relu,,,,,,0.0
+350,TrialState.COMPLETE,0.623686671257019,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+351,TrialState.COMPLETE,0.6350417137145996,,,12448,"[128, 32, 32, 32, 32, 32, 32]","[""relu"", ""tanh"", ""sigmoid"", ""relu"", ""sigmoid"", ""sigmoid"", ""tanh""]",7,0.002,0.0,False,,,,,128,32,32,32,32.0,32.0,32.0,,relu,tanh,sigmoid,relu,sigmoid,sigmoid,tanh,,,0.0
+352,TrialState.COMPLETE,0.6373626589775085,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+353,TrialState.COMPLETE,0.6234038472175598,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+354,TrialState.COMPLETE,0.6307991743087769,,,8864,"[64, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+355,TrialState.COMPLETE,0.6171814799308777,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+356,TrialState.COMPLETE,0.6222891211509705,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+357,TrialState.COMPLETE,0.6293517351150513,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,True,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,1e-5
+358,TrialState.COMPLETE,0.6288442611694336,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+359,TrialState.COMPLETE,0.6302501559257507,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+360,TrialState.COMPLETE,0.6237948536872864,,,5792,"[64, 32, 16, 32, 32]","[""relu"", ""sigmoid"", ""relu"", ""relu"", ""relu""]",5,0.002,0.0,False,,,,,64,32,16,32,32.0,,,,relu,sigmoid,relu,relu,relu,,,,,0.0
+361,TrialState.COMPLETE,0.6348587274551392,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+362,TrialState.COMPLETE,0.6031311750411987,,,9376,"[128, 32, 32, 32]","[""sigmoid"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,sigmoid,tanh,relu,relu,,,,,,0.0
+363,TrialState.COMPLETE,0.6304747462272644,,,12256,"[120, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+364,TrialState.COMPLETE,0.6370298862457275,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+365,TrialState.COMPLETE,0.6389847993850708,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,tanh,relu,,,,,,1e-6
+366,TrialState.COMPLETE,0.6323298215866089,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+367,TrialState.COMPLETE,0.6153846383094788,,,5792,"[64, 32, 32, 32]","[""tanh"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,tanh,tanh,tanh,sigmoid,,,,,,0.0
+368,TrialState.COMPLETE,0.6187121272087097,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.001,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+369,TrialState.COMPLETE,0.6399081349372864,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+370,TrialState.COMPLETE,0.6344427466392517,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+371,TrialState.COMPLETE,0.6386520266532898,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+372,TrialState.COMPLETE,0.6306244730949402,,,7008,"[64, 60, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,60,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+373,TrialState.COMPLETE,0.6366555690765381,,,14496,"[128, 64, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+374,TrialState.COMPLETE,0.6239944696426392,,,8784,"[64, 32, 16, 32, 32, 64, 16]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid"", ""relu"", ""tanh""]",7,0.0015,0.0,False,,,,,64,32,16,32,32.0,64.0,16.0,,relu,tanh,tanh,sigmoid,sigmoid,relu,tanh,,,0.0
+375,TrialState.COMPLETE,0.6197353005409241,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.05,False,,,,,64,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+376,TrialState.COMPLETE,0.6350833177566528,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+377,TrialState.COMPLETE,0.6298258900642395,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+378,TrialState.COMPLETE,0.626581609249115,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,True,,,,,64,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+379,TrialState.COMPLETE,0.6269143223762512,,,8000,"[64, 64, 16, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,64,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+380,TrialState.COMPLETE,0.6281538009643555,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+381,TrialState.COMPLETE,0.6323963403701782,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+382,TrialState.COMPLETE,0.6125645637512207,,,9376,"[128, 32, 32, 32]","[""sigmoid"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,sigmoid,relu,tanh,sigmoid,,,,,,0.0
+383,TrialState.COMPLETE,0.6265566349029541,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,sigmoid,relu,,,,,,0.0
+384,TrialState.COMPLETE,0.6322632431983948,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,1e-5
+385,TrialState.COMPLETE,0.6358153820037842,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+386,TrialState.COMPLETE,0.6347838640213013,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+387,TrialState.COMPLETE,0.6325377821922302,,,5792,"[64, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+388,TrialState.COMPLETE,0.6333447098731995,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,True,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+389,TrialState.COMPLETE,0.6128141283988953,,,7328,"[64, 32, 16, 64, 32]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""sigmoid""]",5,0.002,0.05,False,,,,,64,32,16,64,32.0,,,,relu,tanh,tanh,relu,sigmoid,,,,,1e-4
+390,TrialState.COMPLETE,0.6297094225883484,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,1e-6
+391,TrialState.COMPLETE,0.6294598579406738,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,True,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+392,TrialState.COMPLETE,0.6355324983596802,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+393,TrialState.COMPLETE,0.6396253108978271,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+394,TrialState.COMPLETE,0.6321218609809875,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+395,TrialState.COMPLETE,0.637113094329834,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+396,TrialState.COMPLETE,0.6393258571624756,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+397,TrialState.COMPLETE,0.6333696842193604,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+398,TrialState.COMPLETE,0.6281455159187317,,,4768,"[64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+399,TrialState.COMPLETE,0.6345259547233582,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+400,TrialState.COMPLETE,0.6308407783508301,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""tanh""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,tanh,,,,,,0.0
+401,TrialState.COMPLETE,0.6372960805892944,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,relu,,,,,,0.0
+402,TrialState.COMPLETE,0.6282370090484619,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+403,TrialState.COMPLETE,0.6324795484542847,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+404,TrialState.COMPLETE,0.6343928575515747,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+405,TrialState.COMPLETE,0.6306660771369934,,,5440,"[64, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+406,TrialState.COMPLETE,0.6252838969230652,,,5440,"[64, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+407,TrialState.COMPLETE,0.6251757144927979,,,10400,"[128, 32, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""relu"", ""relu""]",5,0.002,0.1,False,,,,,128,32,32,32,32.0,,,,relu,relu,tanh,relu,relu,,,,,0.0
+408,TrialState.COMPLETE,0.6250759363174438,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+409,TrialState.COMPLETE,0.6321052312850952,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+410,TrialState.COMPLETE,0.6316061019897461,,,19548,"[128, 64, 16, 32, 32, 64, 32, 44]","[""relu"", ""relu"", ""sigmoid"", ""sigmoid"", ""sigmoid"", ""relu"", ""tanh"", ""relu""]",8,0.002,0.0,False,,,,,128,64,16,32,32.0,64.0,32.0,44.0,relu,relu,sigmoid,sigmoid,sigmoid,relu,tanh,relu,,0.0
+411,TrialState.COMPLETE,0.6363726854324341,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+412,TrialState.COMPLETE,0.6280456781387329,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+413,TrialState.COMPLETE,0.63435959815979,,,12928,"[120, 64, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,64,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+414,TrialState.COMPLETE,0.6103101968765259,,,9376,"[128, 32, 32, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,sigmoid,tanh,tanh,relu,,,,,,0.0
+415,TrialState.COMPLETE,0.6350583434104919,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+416,TrialState.COMPLETE,0.6293351054191589,,,5440,"[64, 32, 16, 64]","[""relu"", ""sigmoid"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,sigmoid,tanh,relu,,,,,,1e-6
+417,TrialState.COMPLETE,0.6364060044288635,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+418,TrialState.COMPLETE,0.6315811276435852,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+419,TrialState.COMPLETE,0.6310403943061829,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+420,TrialState.COMPLETE,0.6353079080581665,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+421,TrialState.COMPLETE,0.6261074542999268,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,1e-5
+422,TrialState.COMPLETE,0.6339436769485474,,,8864,"[64, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.0015,0.0,False,,,,,64,64,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+423,TrialState.COMPLETE,0.6364060044288635,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-6
+424,TrialState.COMPLETE,0.6306328177452087,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.001,0.0,False,,,,,128,32,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+425,TrialState.COMPLETE,0.6310819983482361,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+426,TrialState.COMPLETE,0.6287195086479187,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+427,TrialState.COMPLETE,0.6339436769485474,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+428,TrialState.COMPLETE,0.587974488735199,,,4768,"[64, 32, 16, 32]","[""sigmoid"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,sigmoid,tanh,tanh,sigmoid,,,,,,0.0
+429,TrialState.COMPLETE,0.6399747133255005,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+430,TrialState.COMPLETE,0.6351332068443298,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+431,TrialState.COMPLETE,0.6292186379432678,,,6976,"[64, 32, 16, 32, 64]","[""relu"", ""tanh"", ""tanh"", ""tanh"", ""sigmoid""]",5,0.002,0.0,False,,,,,64,32,16,32,64.0,,,,relu,tanh,tanh,tanh,sigmoid,,,,,0.0
+432,TrialState.COMPLETE,0.6271306276321411,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,1e-4
+433,TrialState.COMPLETE,0.6323630809783936,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,1e-5
+434,TrialState.COMPLETE,0.6333696842193604,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+435,TrialState.COMPLETE,0.6333363652229309,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+436,TrialState.COMPLETE,0.6302251815795898,,,5792,"[64, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+437,TrialState.COMPLETE,0.6346756815910339,,,7904,"[120, 32, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+438,TrialState.COMPLETE,0.6315312385559082,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+439,TrialState.COMPLETE,0.6257330775260925,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+440,TrialState.COMPLETE,0.6237698793411255,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.05,True,,,,,128,64,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+441,TrialState.COMPLETE,0.6375290155410767,,,12256,"[120, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+442,TrialState.COMPLETE,0.6369051337242126,,,9376,"[128, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+443,TrialState.COMPLETE,0.6368551850318909,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.0015,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+444,TrialState.COMPLETE,0.626390278339386,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""relu"", ""sigmoid""]",4,0.002,0.0,True,,,,,64,64,16,32,,,,,relu,relu,relu,sigmoid,,,,,,0.0
+445,TrialState.COMPLETE,0.6239196062088013,,,12960,"[128, 64, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,tanh,relu,tanh,sigmoid,,,,,,0.0
+446,TrialState.COMPLETE,0.6350417137145996,,,10400,"[128, 32, 16, 32, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""relu"", ""tanh""]",6,0.002,0.0,False,,,,,128,32,16,32,32.0,32.0,,,relu,relu,tanh,sigmoid,relu,tanh,,,,0.0
+447,TrialState.COMPLETE,0.6357155442237854,,,14496,"[128, 64, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.0015,0.0,False,,,,,128,64,32,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+448,TrialState.COMPLETE,0.6359484791755676,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+449,TrialState.COMPLETE,0.6381112933158875,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+450,TrialState.COMPLETE,0.6357155442237854,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.001,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+451,TrialState.COMPLETE,0.6297510266304016,,,7008,"[64, 60, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,60,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+452,TrialState.COMPLETE,0.6313981413841248,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+453,TrialState.COMPLETE,0.6298342347145081,,,9628,"[64, 32, 16, 32, 32, 64, 16, 44]","[""relu"", ""tanh"", ""tanh"", ""relu"", ""tanh"", ""sigmoid"", ""sigmoid"", ""relu""]",8,0.002,0.0,False,,,,,64,32,16,32,32.0,64.0,16.0,44.0,relu,tanh,tanh,relu,tanh,sigmoid,sigmoid,relu,,0.0
+454,TrialState.COMPLETE,0.6399913430213928,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+455,TrialState.COMPLETE,0.6377785801887512,,,10560,"[128, 32, 32, 64]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.0015,0.0,False,,,,,128,32,32,64,,,,,relu,tanh,relu,relu,,,,,,0.0
+456,TrialState.COMPLETE,0.6321551203727722,,,13472,"[128, 32, 16, 32, 64, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""tanh"", ""relu"", ""tanh"", ""sigmoid""]",8,0.002,0.0,False,,,,,128,32,16,32,64.0,32.0,16.0,32.0,relu,relu,tanh,sigmoid,tanh,relu,tanh,sigmoid,,0.0
+457,TrialState.COMPLETE,0.6326625943183899,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+458,TrialState.COMPLETE,0.6225636601448059,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",4,0.0015,0.1,False,,,,,128,32,32,32,,,,,relu,tanh,sigmoid,sigmoid,,,,,,0.0
+459,TrialState.COMPLETE,0.632304847240448,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+460,TrialState.COMPLETE,0.6339020729064941,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+461,TrialState.COMPLETE,0.6368635296821594,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+462,TrialState.COMPLETE,0.6277462244033813,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+463,TrialState.COMPLETE,0.6315062642097473,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,relu,,,,,,0.0
+464,TrialState.COMPLETE,0.635582447052002,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""sigmoid"", ""relu""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,sigmoid,relu,,,,,,0.0
+465,TrialState.COMPLETE,0.6330951452255249,,,8000,"[64, 64, 16, 64]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,64,16,64,,,,,relu,relu,tanh,relu,,,,,,0.0
+466,TrialState.COMPLETE,0.6316061019897461,,,8928,"[120, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+467,TrialState.COMPLETE,0.6393508315086365,,,13984,"[128, 64, 16, 32, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid"", ""sigmoid""]",5,0.0015,0.0,False,,,,,128,64,16,32,32.0,,,,relu,relu,tanh,sigmoid,sigmoid,,,,,0.0
+468,TrialState.COMPLETE,0.6246017217636108,,,12960,"[128, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.1,False,,,,,128,64,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+469,TrialState.COMPLETE,0.6191030740737915,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.001,0.1,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+470,TrialState.COMPLETE,0.6333696842193604,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+471,TrialState.COMPLETE,0.6303998827934265,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+472,TrialState.COMPLETE,0.6354909539222717,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+473,TrialState.COMPLETE,0.6339685916900635,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+474,TrialState.COMPLETE,0.6362729072570801,,,8928,"[120, 32, 16, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""tanh""]",5,0.002,0.0,False,,,,,120,32,16,32,32.0,,,,relu,tanh,tanh,sigmoid,tanh,,,,,0.0
+475,TrialState.COMPLETE,0.6323630809783936,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+476,TrialState.COMPLETE,0.6274634003639221,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,1e-5
+477,TrialState.COMPLETE,0.6319804191589355,,,7328,"[64, 64, 16, 32]","[""relu"", ""tanh"", ""relu"", ""relu""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,tanh,relu,relu,,,,,,0.0
+478,TrialState.COMPLETE,0.6299257278442383,,,7904,"[120, 32, 16, 32]","[""relu"", ""sigmoid"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,sigmoid,tanh,sigmoid,,,,,,0.0
+479,TrialState.COMPLETE,0.6388183832168579,,,8352,"[128, 32, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,1e-5
+480,TrialState.COMPLETE,0.6323381662368774,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,120,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+481,TrialState.COMPLETE,0.6294348835945129,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-4
+482,TrialState.COMPLETE,0.6277961134910583,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.001,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+483,TrialState.COMPLETE,0.628303587436676,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+484,TrialState.COMPLETE,0.6231293082237244,,,9376,"[128, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,32,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+485,TrialState.COMPLETE,0.6356655955314636,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+486,TrialState.COMPLETE,0.6288442611694336,,,5792,"[64, 32, 32, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,32,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+487,TrialState.COMPLETE,0.6100190281867981,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""relu""]",4,0.002,0.1,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,relu,,,,,,0.0
+488,TrialState.COMPLETE,0.6354826092720032,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+489,TrialState.COMPLETE,0.6283618211746216,,,5440,"[64, 32, 16, 64]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+490,TrialState.COMPLETE,0.6327790021896362,,,12960,"[128, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,64,16,32,,,,,relu,relu,tanh,sigmoid,,,,,,0.0
+491,TrialState.COMPLETE,0.6219314336776733,,,7328,"[64, 64, 16, 32]","[""tanh"", ""relu"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,tanh,relu,tanh,sigmoid,,,,,,0.0
+492,TrialState.COMPLETE,0.6320968866348267,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+493,TrialState.COMPLETE,0.623878002166748,,,4768,"[64, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,64,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,1e-5
+494,TrialState.COMPLETE,0.6319555044174194,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+495,TrialState.COMPLETE,0.6325793862342834,,,15008,"[128, 64, 16, 32, 32, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid"", ""sigmoid"", ""tanh""]",6,0.001,0.0,False,,,,,128,64,16,32,32.0,32.0,,,relu,tanh,tanh,sigmoid,sigmoid,tanh,,,,0.0
+496,TrialState.COMPLETE,0.6206586956977844,,,7904,"[120, 32, 16, 32]","[""relu"", ""tanh"", ""tanh"", ""sigmoid""]",4,0.001,0.1,False,,,,,120,32,16,32,,,,,relu,tanh,tanh,sigmoid,,,,,,0.0
+497,TrialState.COMPLETE,0.6318805813789368,,,7328,"[64, 64, 16, 32]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,64,16,32,,,,,relu,relu,tanh,relu,,,,,,0.0
+498,TrialState.COMPLETE,0.6314064264297485,,,8352,"[128, 32, 16, 32]","[""relu"", ""tanh"", ""relu"", ""sigmoid""]",4,0.002,0.0,False,,,,,128,32,16,32,,,,,relu,tanh,relu,sigmoid,,,,,,0.0
+499,TrialState.COMPLETE,0.6290023326873779,,,5440,"[64, 32, 16, 64]","[""relu"", ""relu"", ""tanh"", ""relu""]",4,0.002,0.0,False,,,,,64,32,16,64,,,,,relu,relu,tanh,relu,,,,,,0.0
