@@ -1,0 +1,33 @@
+{
+  "trial": "479",
+  "units": [
+    128,
+    32,
+    16,
+    32
+  ],
+  "acts": [
+    "relu",
+    "relu",
+    "relu",
+    "relu"
+  ],
+  "dropout": 0.0,
+  "batchnorm": false,
+  "l1_coeff": 0.0,
+  "input_shape": [
+    8,
+    3
+  ],
+  "num_classes": 5,
+  "weights": null,
+  "project_dir": "hls4ml_projects/trial_479_20250830_005039",
+  "backend": "Vitis",
+  "io_type": "io_parallel",
+  "default_precision": "ap_fixed<8,3>",
+  "reuse_factor": 1,
+  "strategy": "Latency",
+  "clock_period": 5.0,
+  "board": null,
+  "part": "xcvu13p-flga2577-2-e"
+}

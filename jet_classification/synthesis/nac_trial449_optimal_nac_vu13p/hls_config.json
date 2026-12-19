@@ -1,0 +1,157 @@
+{
+  "Model": {
+    "Precision": "ap_fixed<8,3>",
+    "ReuseFactor": 1,
+    "Strategy": "Latency",
+    "BramFactor": 1000000000,
+    "TraceOutput": false,
+    "IOType": "io_parallel"
+  },
+  "LayerName": {
+    "x_in": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "flatten": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "dense_1": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "weight": "ap_fixed<8,3>",
+        "bias": "ap_fixed<8,3>",
+        "accum": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "dense_1_linear": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "act_1": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "dense_2": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "weight": "ap_fixed<8,3>",
+        "bias": "ap_fixed<8,3>",
+        "accum": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "dense_2_linear": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "act_2": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "dense_3": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "weight": "ap_fixed<8,3>",
+        "bias": "ap_fixed<8,3>",
+        "accum": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "dense_3_linear": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "act_3": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "dense_4": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "weight": "ap_fixed<8,3>",
+        "bias": "ap_fixed<8,3>",
+        "accum": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "dense_4_linear": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "act_4": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    },
+    "y_out": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "weight": "ap_fixed<8,3>",
+        "bias": "ap_fixed<8,3>",
+        "accum": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1
+    },
+    "y_out_linear": {
+      "Trace": false,
+      "Precision": {
+        "result": "ap_fixed<8,3>",
+        "table": "ap_fixed<8,3>"
+      },
+      "ReuseFactor": 1,
+      "TableSize": 1024
+    }
+  }
+}

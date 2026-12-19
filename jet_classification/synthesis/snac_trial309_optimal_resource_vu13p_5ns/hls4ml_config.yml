@@ -1,0 +1,132 @@
+Backend: Vivado
+ClockPeriod: 5.0
+ClockUncertainty: 12.5%
+HLSConfig:
+  LayerName:
+    act_1:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    act_2:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    act_3:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    act_4:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    dense_1:
+      Precision:
+        accum: ap_fixed<8,3>
+        bias: ap_fixed<8,3>
+        result: ap_fixed<8,3>
+        weight: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    dense_1_linear:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    dense_2:
+      Precision:
+        accum: ap_fixed<8,3>
+        bias: ap_fixed<8,3>
+        result: ap_fixed<8,3>
+        weight: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    dense_2_linear:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    dense_3:
+      Precision:
+        accum: ap_fixed<8,3>
+        bias: ap_fixed<8,3>
+        result: ap_fixed<8,3>
+        weight: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    dense_3_linear:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    dense_4:
+      Precision:
+        accum: ap_fixed<8,3>
+        bias: ap_fixed<8,3>
+        result: ap_fixed<8,3>
+        weight: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    dense_4_linear:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+    x_in:
+      Precision:
+        result: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    y_out:
+      Precision:
+        accum: ap_fixed<8,3>
+        bias: ap_fixed<8,3>
+        result: ap_fixed<8,3>
+        weight: ap_fixed<8,3>
+      ReuseFactor: 1
+      Trace: false
+    y_out_linear:
+      Precision:
+        result: ap_fixed<8,3>
+        table: ap_fixed<8,3>
+      ReuseFactor: 1
+      TableSize: 1024
+      Trace: false
+  Model:
+    BramFactor: 1000000000
+    Precision: ap_fixed<8,3>
+    ReuseFactor: 1
+    Strategy: Latency
+    TraceOutput: false
+IOType: io_parallel
+InputData: null
+KerasModel: !keras_model '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/keras_model.keras'
+OutputDir: /home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns
+OutputPredictions: null
+Part: xcvu13p-flga2577-2-e
+ProjectName: NN
+Stamp: 26497f01
+Version: 1.0.0
+WriterConfig:
+  Namespace: null
+  WriteTar: false
+  WriteWeightsTxt: true

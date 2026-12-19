@@ -1,0 +1,430 @@
+nohup: ignoring input
+
+****** Vivado v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:35 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source vivado_synth.tcl
+# set tcldir [file dirname [info script]]
+# source [file join $tcldir project.tcl]
+## variable project_name
+## set project_name "NN"
+## variable backend
+## set backend "vivado"
+## variable part
+## set part "xcvu13p-flga2577-2-e"
+## variable clock_period
+## set clock_period 5.0
+## variable clock_uncertainty
+## set clock_uncertainty 12.5%
+## variable version
+## set version "1.0.0"
+# add_files ${project_name}_prj/solution1/syn/vhdl
+CRITICAL WARNING: [Board 49-56] Problem parsing board file - /data/software/xilinx/Vivado/2020.1/data/boards/board_files/zub1cg/1.0/board.xml. Board will be ignored.
+Resolution: Please contact your board vendor with this message.
+# synth_design -top ${project_name} -part $part
+Command: synth_design -top NN -part xcvu13p-flga2577-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu13p'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu13p'
+INFO: [Common 17-1686] The version limit for your license is '2026.05' and will not allow you to run Xilinx software released after that date (year & month). A version limit expiration means that while you will be able to continue to use the current version of tools or IP with this license, you will not be able to use any updates or new releases.
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 1653735
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2370.484 ; gain = 0.000 ; free physical = 90657 ; free virtual = 117810
+---------------------------------------------------------------------------------
+INFO: [Synth 8-638] synthesizing module 'NN' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:27]
+INFO: [Synth 8-3491] module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:12' bound to instance 'grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_fu_61' of component 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1236]
+INFO: [Synth 8-638] synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:116]
+INFO: [Synth 8-256] done synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' (1#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:116]
+INFO: [Synth 8-3491] module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s.vhd:12' bound to instance 'grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s_fu_129' of component 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1338]
+INFO: [Synth 8-638] synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s.vhd:85]
+INFO: [Synth 8-256] done synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s' (2#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s.vhd:85]
+INFO: [Synth 8-3491] module 'dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:12' bound to instance 'grp_dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_fu_135' of component 'dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1409]
+INFO: [Synth 8-638] synthesizing module 'dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:68]
+INFO: [Synth 8-256] done synthesizing module 'dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0' (3#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0.vhd:68]
+INFO: [Synth 8-3491] module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1.vhd:12' bound to instance 'grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1_fu_171' of component 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1463]
+INFO: [Synth 8-638] synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1.vhd:66]
+INFO: [Synth 8-256] done synthesizing module 'dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1' (4#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1.vhd:66]
+INFO: [Synth 8-3491] module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s.vhd:12' bound to instance 'call_ret1_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s_fu_191' of component 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1515]
+INFO: [Synth 8-638] synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s.vhd:146]
+INFO: [Synth 8-256] done synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s' (5#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config4_s.vhd:146]
+INFO: [Synth 8-3491] module 'dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0.vhd:12' bound to instance 'grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0_fu_259' of component 'dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1647]
+INFO: [Synth 8-638] synthesizing module 'dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0.vhd:51]
+INFO: [Synth 8-256] done synthesizing module 'dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0' (6#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0.vhd:51]
+INFO: [Synth 8-3491] module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s.vhd:12' bound to instance 'grp_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_fu_294' of component 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1684]
+INFO: [Synth 8-638] synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s.vhd:84]
+	Parameter DataWidth bound to: 10 - type: integer 
+	Parameter AddressRange bound to: 1024 - type: integer 
+	Parameter AddressWidth bound to: 10 - type: integer 
+INFO: [Synth 8-3491] module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:2442' bound to instance 'sigmoid_table1_U' of component 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s.vhd:487]
+INFO: [Synth 8-638] synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:2542]
+	Parameter DataWidth bound to: 10 - type: integer 
+	Parameter AddressRange bound to: 1024 - type: integer 
+	Parameter AddressWidth bound to: 10 - type: integer 
+INFO: [Synth 8-3491] module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1_rom' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:9' bound to instance 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1_rom_U' of component 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1_rom' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:2641]
+INFO: [Synth 8-638] synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1_rom' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:111]
+	Parameter DWIDTH bound to: 10 - type: integer 
+	Parameter AWIDTH bound to: 10 - type: integer 
+	Parameter MEM_SIZE bound to: 1024 - type: integer 
+INFO: [Synth 8-256] done synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1_rom' (7#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:111]
+INFO: [Synth 8-256] done synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1' (8#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_sigmoid_table1.vhd:2542]
+INFO: [Synth 8-256] done synthesizing module 'sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s' (9#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s.vhd:84]
+INFO: [Synth 8-3491] module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s.vhd:12' bound to instance 'call_ret3_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s_fu_330' of component 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1754]
+INFO: [Synth 8-638] synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s.vhd:82]
+INFO: [Synth 8-256] done synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s' (10#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config7_s.vhd:82]
+INFO: [Synth 8-3491] module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s' declared at '/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s.vhd:12' bound to instance 'call_ret5_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s_fu_366' of component 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:1822]
+INFO: [Synth 8-638] synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s' [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s' (11#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config10_s.vhd:50]
+INFO: [Synth 8-256] done synthesizing module 'NN' (12#1) [/home/users/jdweitz/nac-opt_mcp/ml-quantum-readout/final/hls4ml_compact_trial309_ap8_3_vu13p_5ns/NN_prj/solution1/syn/vhdl/NN.vhd:27]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:01:17 ; elapsed = 00:01:20 . Memory (MB): peak = 2782.465 ; gain = 411.980 ; free physical = 90116 ; free virtual = 117271
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:01:18 ; elapsed = 00:01:21 . Memory (MB): peak = 2782.465 ; gain = 411.980 ; free physical = 90154 ; free virtual = 117311
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:34 ; elapsed = 00:01:33 . Memory (MB): peak = 2824.371 ; gain = 453.887 ; free physical = 91067 ; free virtual = 118225
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   13 Bit       Adders := 17    
+	   3 Input   12 Bit       Adders := 519   
+	   2 Input   12 Bit       Adders := 65    
+	   3 Input   11 Bit       Adders := 330   
+	   2 Input   11 Bit       Adders := 115   
+	   5 Input    8 Bit       Adders := 71    
+	   8 Input    8 Bit       Adders := 24    
+	   6 Input    8 Bit       Adders := 50    
+	   7 Input    8 Bit       Adders := 39    
+	  11 Input    8 Bit       Adders := 12    
+	  13 Input    8 Bit       Adders := 22    
+	  26 Input    8 Bit       Adders := 2     
+	   4 Input    8 Bit       Adders := 31    
+	   3 Input    8 Bit       Adders := 83    
+	  12 Input    8 Bit       Adders := 24    
+	  14 Input    8 Bit       Adders := 21    
+	   9 Input    8 Bit       Adders := 10    
+	  10 Input    8 Bit       Adders := 8     
+	  15 Input    8 Bit       Adders := 9     
+	   2 Input    8 Bit       Adders := 3     
+	  23 Input    8 Bit       Adders := 1     
+	  27 Input    8 Bit       Adders := 1     
+	  22 Input    8 Bit       Adders := 1     
+	  28 Input    8 Bit       Adders := 1     
+	  24 Input    8 Bit       Adders := 2     
+	  25 Input    8 Bit       Adders := 1     
+	  18 Input    8 Bit       Adders := 4     
+	  20 Input    8 Bit       Adders := 4     
+	  21 Input    8 Bit       Adders := 5     
+	  17 Input    8 Bit       Adders := 4     
+	  16 Input    8 Bit       Adders := 12    
+	  19 Input    8 Bit       Adders := 5     
+	   2 Input    7 Bit       Adders := 532   
+	   3 Input    7 Bit       Adders := 27    
+	   2 Input    6 Bit       Adders := 218   
+	   3 Input    6 Bit       Adders := 8     
+	   2 Input    5 Bit       Adders := 187   
+	   2 Input    4 Bit       Adders := 95    
++---XORs : 
+	   2 Input     10 Bit         XORs := 30    
++---Registers : 
+	              208 Bit    Registers := 1     
+	               10 Bit    Registers := 30    
+	                8 Bit    Registers := 650   
+	                7 Bit    Registers := 2     
+	                6 Bit    Registers := 2     
+	                1 Bit    Registers := 19    
++---ROMs : 
+	                    ROMs := 30    
++---Muxes : 
+	   2 Input  208 Bit        Muxes := 1     
+	   2 Input    8 Bit        Muxes := 143   
+	   2 Input    7 Bit        Muxes := 112   
+	   2 Input    1 Bit        Muxes := 3     
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 12288 (col length:96)
+BRAMs: 5376 (col length: RAMB18 384 RAMB36 192)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7129] Port ap_rst in module dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ap_rst in module dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port ap_rst in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_4_V_read[1] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_4_V_read[0] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_8_V_read[4] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_8_V_read[3] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_8_V_read[2] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_8_V_read[1] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_8_V_read[0] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_16_V_read[4] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_16_V_read[3] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_16_V_read[2] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_16_V_read[1] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_16_V_read[0] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_17_V_read[2] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_17_V_read[1] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_17_V_read[0] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_31_V_read[2] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_31_V_read[1] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+WARNING: [Synth 8-7129] Port data_31_V_read[0] in module dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0 is either unconnected or has no load
+INFO: [Synth 8-3886] merging instance 'grp_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config13_s_fu_294/ap_CS_fsm_reg[0]' (FDSE) to 'ap_CS_fsm_reg[0]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_4_V_reg_2244_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_4_V_reg_2244_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_4_V_reg_2244_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_28_V_reg_2354_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_28_V_reg_2354_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_28_V_reg_2354_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_29_V_reg_2359_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_29_V_reg_2359_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_29_V_reg_2359_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_23_V_reg_2334_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_23_V_reg_2334_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_23_V_reg_2334_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_21_V_reg_2324_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_21_V_reg_2324_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_21_V_reg_2324_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_26_V_reg_2349_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_26_V_reg_2349_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_26_V_reg_2349_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_24_V_reg_2339_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_24_V_reg_2339_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_24_V_reg_2339_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_20_V_reg_2319_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_20_V_reg_2319_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_20_V_reg_2319_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_22_V_reg_2329_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_22_V_reg_2329_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_22_V_reg_2329_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_25_V_reg_2344_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_25_V_reg_2344_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_25_V_reg_2344_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_16_V_reg_2299_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_8_V_reg_2264_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_16_V_reg_2299_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_8_V_reg_2264_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_16_V_reg_2299_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_8_V_reg_2264_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_31_V_reg_2369_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_17_V_reg_2304_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_31_V_reg_2369_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_17_V_reg_2304_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_31_V_reg_2369_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_17_V_reg_2304_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_30_V_reg_2364_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_30_V_reg_2364_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_30_V_reg_2364_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_10_V_reg_2274_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_10_V_reg_2274_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_10_V_reg_2274_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_11_V_reg_2279_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_11_V_reg_2279_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_11_V_reg_2279_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_13_V_reg_2289_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_13_V_reg_2289_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_13_V_reg_2289_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_18_V_reg_2309_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_18_V_reg_2309_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_18_V_reg_2309_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_19_V_reg_2314_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_19_V_reg_2314_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_19_V_reg_2314_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_14_V_reg_2294_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_14_V_reg_2294_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_14_V_reg_2294_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_9_V_reg_2269_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_9_V_reg_2269_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_9_V_reg_2269_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_12_V_reg_2284_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_12_V_reg_2284_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_12_V_reg_2284_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_2_V_reg_2234_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_2_V_reg_2234_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_2_V_reg_2234_reg[7]' (FDE) to 'layer13_out_0_V_reg_2224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_0_V_reg_2224_reg[5]' (FDE) to 'layer13_out_0_V_reg_2224_reg[6]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_0_V_reg_2224_reg[6]' (FDE) to 'layer13_out_0_V_reg_2224_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_0_V_reg_2224_reg[7]' (FDE) to 'layer13_out_6_V_reg_2254_reg[5]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_6_V_reg_2254_reg[5]' (FDE) to 'layer13_out_6_V_reg_2254_reg[6]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_6_V_reg_2254_reg[6]' (FDE) to 'layer13_out_6_V_reg_2254_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_6_V_reg_2254_reg[7]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_3_V_reg_2239_reg[5]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_3_V_reg_2239_reg[6]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_3_V_reg_2239_reg[7]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_7_V_reg_2259_reg[5]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_7_V_reg_2259_reg[6]' (FDE) to 'layer13_out_7_V_reg_2259_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_7_V_reg_2259_reg[7]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_1_V_reg_2229_reg[5]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_1_V_reg_2229_reg[6]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_1_V_reg_2229_reg[7]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_5_V_reg_2249_reg[5]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer13_out_5_V_reg_2249_reg[6]' (FDE) to 'layer13_out_5_V_reg_2249_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\layer13_out_5_V_reg_2249_reg[7] )
+INFO: [Synth 8-3886] merging instance 'layer4_out_63_V_reg_1979_reg[7]' (FDE) to 'layer4_out_62_V_reg_1974_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_62_V_reg_1974_reg[7]' (FDE) to 'layer4_out_60_V_reg_1964_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_61_V_reg_1969_reg[7]' (FDE) to 'layer4_out_60_V_reg_1964_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_60_V_reg_1964_reg[7]' (FDE) to 'layer4_out_58_V_reg_1954_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_59_V_reg_1959_reg[7]' (FDE) to 'layer4_out_58_V_reg_1954_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_58_V_reg_1954_reg[7]' (FDE) to 'layer4_out_56_V_reg_1944_reg[7]'
+INFO: [Synth 8-3886] merging instance 'layer4_out_57_V_reg_1949_reg[7]' (FDE) to 'layer4_out_56_V_reg_1944_reg[7]'
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\layer4_out_56_V_reg_1944_reg[7] )
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\ap_CS_fsm_reg[0] )
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:32 ; elapsed = 00:03:06 . Memory (MB): peak = 3579.949 ; gain = 1209.465 ; free physical = 82357 ; free virtual = 109552
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:36 ; elapsed = 00:03:15 . Memory (MB): peak = 3579.949 ; gain = 1209.465 ; free physical = 82271 ; free virtual = 109503
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1_fu_171/add_ln703_614_reg_38294_reg[5] )
+INFO: [Synth 8-3886] merging instance 'i_1/grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1_fu_171/ap_ce_reg_reg' (FD) to 'i_1/grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0_fu_259/ap_ce_reg_reg'
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:40 ; elapsed = 00:03:20 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82275 ; free virtual = 109489
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:47 ; elapsed = 00:03:32 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82272 ; free virtual = 109524
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:47 ; elapsed = 00:03:33 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82272 ; free virtual = 109525
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:49 ; elapsed = 00:03:35 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82272 ; free virtual = 109524
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:49 ; elapsed = 00:03:35 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82279 ; free virtual = 109532
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:50 ; elapsed = 00:03:35 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82276 ; free virtual = 109528
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:50 ; elapsed = 00:03:35 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82276 ; free virtual = 109528
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY8   |  3338|
+|3     |LUT1     |  3585|
+|4     |LUT2     |  7263|
+|5     |LUT3     | 11593|
+|6     |LUT4     |  8303|
+|7     |LUT5     |  7906|
+|8     |LUT6     |  8064|
+|9     |RAMB18E2 |    14|
+|10    |FDRE     |  5061|
+|11    |IBUF     |   212|
+|12    |OBUF     |    12|
++------+---------+------+
+
+Report Instance Areas: 
++------+-----------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+------+
+|      |Instance                                                                                       |Module                                                                            |Cells |
++------+-----------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+------+
+|1     |top                                                                                            |                                                                                  | 55352|
+|2     |  grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1_fu_171 |dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_1 |  2462|
+|3     |  grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_fu_61    |dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0   | 13967|
+|4     |  grp_dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s_fu_129 |dense_latency_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_s | 15087|
+|5     |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0_fu_259                  |dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config14_0_0                  |   402|
+|6     |  grp_dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_fu_135         |dense_latency_ap_fixed_ap_fixed_config8_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0_0         |  4131|
++------+-----------------------------------------------------------------------------------------------+----------------------------------------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:50 ; elapsed = 00:03:35 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 82276 ; free virtual = 109528
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 21 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:54 ; elapsed = 00:03:37 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 89678 ; free virtual = 116930
+Synthesis Optimization Complete : Time (s): cpu = 00:02:54 ; elapsed = 00:03:37 . Memory (MB): peak = 3591.875 ; gain = 1221.391 ; free physical = 89684 ; free virtual = 116929
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.38 ; elapsed = 00:00:00.39 . Memory (MB): peak = 3591.875 ; gain = 0.000 ; free physical = 89645 ; free virtual = 116890
+INFO: [Netlist 29-17] Analyzing 3551 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q0_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q11_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q13_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q16_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q18_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q20_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q22_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q24_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q26_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q28_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q2_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q4_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q6_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q9_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00 . Memory (MB): peak = 3680.633 ; gain = 0.000 ; free physical = 89514 ; free virtual = 116759
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 213 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  IBUF => IBUF (IBUFCTRL, INBUF): 212 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+165 Infos, 21 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:07 ; elapsed = 00:03:55 . Memory (MB): peak = 3680.633 ; gain = 1324.367 ; free physical = 89598 ; free virtual = 116843
+# report_utilization -file vivado_synth.rpt
+INFO: [Common 17-206] Exiting Vivado at Thu May 14 14:36:59 2026...

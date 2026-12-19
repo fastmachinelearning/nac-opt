@@ -1,0 +1,64 @@
+
+# num_layers: [2, 3, 4, 5, 6, 7, 8]
+# hidden_units_options: [8, 16, 32, 64, 128]
+# activation_options: ["relu", "tanh", "sigmoid"]
+# batchnorm_options: [true, false]
+
+# # Shared hyperparameters
+# learning_rate: [0.001, 0.0012, 0.0013]
+# dropout_rate: [0.0, 0.1, 0.2, 0.3]
+
+# # Hardware configuration targets
+# hardware_targets:
+#   boards: ["pynq-z2", "zcu102", "alveo-u200"]
+#   precisions: ["ap_fixed<2,1>", "ap_fixed<8,3>", "ap_fixed<16,6>"]
+#   reuse_factors: [1, 2, 4, 8, 16, 32, 64]
+#   strategies: ["Latency", "Resource"]
+
+# ##################################################
+# # Below is more constrained to be similar to the well performing baseline model
+# num_layers: [4, 5, 6, 7, 8]
+# hidden_units_options: [24, 32, 40, 44, 48, 56, 60, 64, 72, 80, 96, 120, 144]
+# activation_options: ["relu"]
+# batchnorm_options: [false, true]
+
+# # Shared hyperparameters
+# learning_rate: [0.0010, 0.0011, 0.0012, 0.0013]
+# dropout_rate: [0.0, 0.05, 0.1]
+
+# # Hardware configuration targets (kept as is; code currently uses a single known good combo)
+# hardware_targets:
+#   boards: ["pynq-z2", "zcu102", "alveo-u200"]
+#   precisions: ["ap_fixed<2,1>", "ap_fixed<8,3>", "ap_fixed<16,6>"]
+#   reuse_factors: [1, 2, 4, 8, 16, 32, 64]
+#   strategies: ["Latency", "Resource"]
+# ##################################################
+
+# let the search vary depth
+num_layers: [4, 5, 6, 7, 8]
+
+# still required (fallback if per-layer not provided)
+hidden_units_options: [8, 16, 32, 64, 128]
+
+# per-layer options (we’ll take the first L lists when L<8)
+hidden_units_layer_options:
+  - [64, 120, 128]  # layer 1
+  - [32, 60, 64]   # layer 2
+  - [16, 32]    # layer 3
+  - [32, 64]   # layer 4
+  - [32, 64]   # layer 5
+  - [32, 64]   # layer 6
+  - [16, 32]    # layer 7
+  - [32, 44, 64]   # layer 8
+
+activation_options: ["relu", "tanh", "sigmoid"] # maybe remove tanh and sigmoid
+batchnorm_options: [true, false]
+learning_rate: [0.0010, 0.0015, 0.0020]
+l1_options: [0.0, 1e-6, 1e-5, 1e-4] # added, as baseline includes
+dropout_rate: [0.0, 0.05, 0.1]
+
+hardware_targets:
+  boards: ["alveo-u200"]
+  precisions: ["ap_fixed<8,3>"] # no 32 option with rule4ml, so just use this as we'll synthesize to 8 bit after local
+  reuse_factors: [1]
+  strategies: ["Latency"]

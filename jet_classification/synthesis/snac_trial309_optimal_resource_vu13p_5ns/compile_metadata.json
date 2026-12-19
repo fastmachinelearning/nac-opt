@@ -1,0 +1,27 @@
+{
+  "trial": "309",
+  "from_csv": "/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/results/results_8-28_clean_500trial_5epoch_20pop_snac-pack/trials.csv",
+  "units": [
+    64,
+    32,
+    16,
+    32
+  ],
+  "acts": [
+    "relu",
+    "relu",
+    "relu",
+    "sigmoid"
+  ],
+  "dropout": 0.0,
+  "batchnorm": false,
+  "l1_coeff": 0.0,
+  "input_features": 26,
+  "num_classes": 1,
+  "default_precision": "ap_fixed<8,3>",
+  "reuse_factor": 1,
+  "strategy": "Latency",
+  "backend": "Vivado",
+  "board": null,
+  "part": "xcvu13p-flga2577-2-e"
+}

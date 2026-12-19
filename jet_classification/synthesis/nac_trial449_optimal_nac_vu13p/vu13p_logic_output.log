@@ -1,0 +1,877 @@
+nohup: ignoring input
+
+****** Vivado v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:35 MDT 2020
+  **** IP Build 2902112 on Wed May 27 22:43:36 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+source vivado_synth.tcl
+# set tcldir [file dirname [info script]]
+# source [file join $tcldir project.tcl]
+## variable project_name
+## set project_name "myproject"
+## variable backend
+## set backend "vitis"
+## variable part
+## set part "xcvu13p-flga2577-2-e"
+## variable clock_period
+## set clock_period 5.0
+## variable clock_uncertainty
+## set clock_uncertainty 27%
+## variable version
+## set version "1.0.0"
+## variable maximum_size
+## set maximum_size 4096
+# add_files ${project_name}_prj/solution1/syn/verilog
+CRITICAL WARNING: [Board 49-56] Problem parsing board file - /data/software/xilinx/Vivado/2020.1/data/boards/board_files/zub1cg/1.0/board.xml. Board will be ignored.
+Resolution: Please contact your board vendor with this message.
+# synth_design -top ${project_name} -part $part
+Command: synth_design -top myproject -part xcvu13p-flga2577-2-e
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xcvu13p'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xcvu13p'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 4 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 3787758
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:03 ; elapsed = 00:00:04 . Memory (MB): peak = 2363.523 ; gain = 0.000 ; free physical = 76307 ; free virtual = 114956
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'myproject' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject.v:12]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 12'b000000000001 
+	Parameter ap_ST_fsm_pp0_stage1 bound to: 12'b000000000010 
+	Parameter ap_ST_fsm_pp0_stage2 bound to: 12'b000000000100 
+	Parameter ap_ST_fsm_pp0_stage3 bound to: 12'b000000001000 
+	Parameter ap_ST_fsm_pp0_stage4 bound to: 12'b000000010000 
+	Parameter ap_ST_fsm_pp0_stage5 bound to: 12'b000000100000 
+	Parameter ap_ST_fsm_pp0_stage6 bound to: 12'b000001000000 
+	Parameter ap_ST_fsm_pp0_stage7 bound to: 12'b000010000000 
+	Parameter ap_ST_fsm_pp0_stage8 bound to: 12'b000100000000 
+	Parameter ap_ST_fsm_pp0_stage9 bound to: 12'b001000000000 
+	Parameter ap_ST_fsm_pp0_stage10 bound to: 12'b010000000000 
+	Parameter ap_ST_fsm_pp0_stage11 bound to: 12'b100000000000 
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s' (1#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s.v:10]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 12'b000000000001 
+	Parameter ap_ST_fsm_pp0_stage1 bound to: 12'b000000000010 
+	Parameter ap_ST_fsm_pp0_stage2 bound to: 12'b000000000100 
+	Parameter ap_ST_fsm_pp0_stage3 bound to: 12'b000000001000 
+	Parameter ap_ST_fsm_pp0_stage4 bound to: 12'b000000010000 
+	Parameter ap_ST_fsm_pp0_stage5 bound to: 12'b000000100000 
+	Parameter ap_ST_fsm_pp0_stage6 bound to: 12'b000001000000 
+	Parameter ap_ST_fsm_pp0_stage7 bound to: 12'b000010000000 
+	Parameter ap_ST_fsm_pp0_stage8 bound to: 12'b000100000000 
+	Parameter ap_ST_fsm_pp0_stage9 bound to: 12'b001000000000 
+	Parameter ap_ST_fsm_pp0_stage10 bound to: 12'b010000000000 
+	Parameter ap_ST_fsm_pp0_stage11 bound to: 12'b100000000000 
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s' (2#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_8s_5ns_13_1_0' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5ns_13_1_0.v:16]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 1 - type: integer 
+	Parameter din0_WIDTH bound to: 8 - type: integer 
+	Parameter din1_WIDTH bound to: 5 - type: integer 
+	Parameter dout_WIDTH bound to: 13 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_8s_5ns_13_1_0_Multiplier_0' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5ns_13_1_0.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_8s_5ns_13_1_0_Multiplier_0' (3#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5ns_13_1_0.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_8s_5ns_13_1_0' (4#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5ns_13_1_0.v:16]
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_8s_5s_13_1_0' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5s_13_1_0.v:16]
+	Parameter ID bound to: 1 - type: integer 
+	Parameter NUM_STAGE bound to: 1 - type: integer 
+	Parameter din0_WIDTH bound to: 8 - type: integer 
+	Parameter din1_WIDTH bound to: 5 - type: integer 
+	Parameter dout_WIDTH bound to: 13 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'myproject_mul_8s_5s_13_1_0_Multiplier_1' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5s_13_1_0.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_8s_5s_13_1_0_Multiplier_1' (5#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5s_13_1_0.v:8]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_mul_8s_5s_13_1_0' (6#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_mul_8s_5s_13_1_0.v:16]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s' (7#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s' (8#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s.v:10]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 3'b001 
+	Parameter ap_ST_fsm_pp0_stage1 bound to: 3'b010 
+	Parameter ap_ST_fsm_pp0_stage2 bound to: 3'b100 
+INFO: [Synth 8-6155] done synthesizing module 'myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s' (9#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:10]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1460]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1462]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1464]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1466]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1468]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1470]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1472]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1474]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1476]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1478]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1480]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1482]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1484]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1486]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1488]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1490]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1492]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1494]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1496]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1498]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1500]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1502]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1504]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1506]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1508]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1510]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1512]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1514]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1516]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1518]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1520]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1522]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1524]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1526]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1528]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1530]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1532]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1534]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1536]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1538]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1540]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1542]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1544]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1546]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1548]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1550]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1552]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1554]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1556]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1558]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1560]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1562]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1564]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1566]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1568]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1570]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1572]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1574]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1576]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1578]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1580]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1582]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1584]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1586]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1588]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1590]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1592]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1594]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1596]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1598]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1600]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1602]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1604]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1606]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1608]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1610]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1612]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1614]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1616]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1618]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1620]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1622]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1624]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1626]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1628]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1630]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1632]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1634]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1636]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1638]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1640]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1642]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1644]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1646]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1648]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1650]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1652]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1654]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1656]
+WARNING: [Synth 8-589] replacing case/wildcard equality operator === with logical equality operator == [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:1658]
+INFO: [Common 17-14] Message 'Synth 8-589' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-6155] done synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s' (10#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config5_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s.v:10]
+	Parameter ap_ST_fsm_pp0_stage0 bound to: 1'b1 
+INFO: [Synth 8-6157] synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:472]
+	Parameter DataWidth bound to: 10 - type: integer 
+	Parameter AddressRange bound to: 1024 - type: integer 
+	Parameter AddressWidth bound to: 10 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:6]
+	Parameter DWIDTH bound to: 10 - type: integer 
+	Parameter AWIDTH bound to: 10 - type: integer 
+	Parameter MEM_SIZE bound to: 1024 - type: integer 
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:129]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:130]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:131]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:132]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:133]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:134]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:135]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:136]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:137]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:138]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:139]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:140]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:141]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:142]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:143]
+INFO: [Synth 8-3876] $readmem data file './myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom.dat' is read successfully [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:144]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table_rom' (11#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:6]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table' (12#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_sigmoid_table.v:472]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s' (13#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config8_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config8_s.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config8_s' (14#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config8_s.v:10]
+INFO: [Synth 8-6157] synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config11_s' [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config11_s.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config11_s' (15#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject_relu_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_relu_config11_s.v:10]
+INFO: [Synth 8-6155] done synthesizing module 'myproject' (16#1) [/home/users/jdweitz/nac-opt_tutorial/nac-opt/compact/utils/hls4ml_projects/trial_449_20250830_005324/myproject_prj/solution1/syn/verilog/myproject.v:12]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:57 ; elapsed = 00:01:00 . Memory (MB): peak = 2857.504 ; gain = 493.980 ; free physical = 71465 ; free virtual = 110163
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:58 ; elapsed = 00:01:02 . Memory (MB): peak = 2857.504 ; gain = 493.980 ; free physical = 71450 ; free virtual = 110154
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xcvu13p-flga2577-2-e
+INFO: [Synth 8-6742] Reading net delay rules and data
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xcvu13p-flga2577-2-e
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:58 ; elapsed = 00:01:02 . Memory (MB): peak = 2865.508 ; gain = 501.984 ; free physical = 71455 ; free virtual = 110159
+---------------------------------------------------------------------------------
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+INFO: [Synth 8-4490] FSM extraction disabled for register 'ap_CS_fsm_reg' through user attribute
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:01:16 ; elapsed = 00:01:14 . Memory (MB): peak = 2865.508 ; gain = 501.984 ; free physical = 71034 ; free virtual = 109746
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Adders : 
+	   3 Input   13 Bit       Adders := 23    
+	   3 Input   12 Bit       Adders := 525   
+	   2 Input   12 Bit       Adders := 64    
+	   3 Input   11 Bit       Adders := 515   
+	   2 Input   11 Bit       Adders := 175   
+	   2 Input    8 Bit       Adders := 248   
+	   3 Input    8 Bit       Adders := 196   
+	   5 Input    8 Bit       Adders := 118   
+	   6 Input    8 Bit       Adders := 57    
+	   4 Input    8 Bit       Adders := 140   
+	  21 Input    8 Bit       Adders := 11    
+	  23 Input    8 Bit       Adders := 4     
+	  27 Input    8 Bit       Adders := 3     
+	  25 Input    8 Bit       Adders := 4     
+	  17 Input    8 Bit       Adders := 12    
+	  19 Input    8 Bit       Adders := 6     
+	   7 Input    8 Bit       Adders := 41    
+	  15 Input    8 Bit       Adders := 18    
+	  10 Input    8 Bit       Adders := 7     
+	   9 Input    8 Bit       Adders := 7     
+	   8 Input    8 Bit       Adders := 16    
+	  13 Input    8 Bit       Adders := 27    
+	  14 Input    8 Bit       Adders := 23    
+	  18 Input    8 Bit       Adders := 4     
+	  12 Input    8 Bit       Adders := 15    
+	  16 Input    8 Bit       Adders := 11    
+	  11 Input    8 Bit       Adders := 13    
+	   2 Input    7 Bit       Adders := 1288  
+	   3 Input    7 Bit       Adders := 102   
+	   4 Input    7 Bit       Adders := 1     
+	   2 Input    6 Bit       Adders := 461   
+	   3 Input    6 Bit       Adders := 12    
+	   2 Input    5 Bit       Adders := 394   
+	   2 Input    4 Bit       Adders := 225   
++---XORs : 
+	   2 Input     10 Bit         XORs := 32    
++---Registers : 
+	               12 Bit    Registers := 2     
+	               10 Bit    Registers := 32    
+	                9 Bit    Registers := 1     
+	                8 Bit    Registers := 1245  
+	                7 Bit    Registers := 116   
+	                6 Bit    Registers := 169   
+	                5 Bit    Registers := 122   
+	                4 Bit    Registers := 63    
+	                3 Bit    Registers := 23    
+	                2 Bit    Registers := 1     
+	                1 Bit    Registers := 15    
++---ROMs : 
+	                    ROMs := 32    
++---Muxes : 
+	  13 Input   12 Bit        Muxes := 2     
+	   2 Input    8 Bit        Muxes := 83    
+	   2 Input    7 Bit        Muxes := 168   
+	  12 Input    5 Bit        Muxes := 1     
+	   2 Input    3 Bit        Muxes := 3     
+	   4 Input    3 Bit        Muxes := 1     
+	   2 Input    2 Bit        Muxes := 6     
+	   2 Input    1 Bit        Muxes := 10    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 12288 (col length:96)
+BRAMs: 5376 (col length: RAMB18 384 RAMB36 192)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+INFO: [Synth 8-3886] merging instance 'sext_ln708_946_reg_61039_reg[4]' (FD) to 'sext_ln708_946_reg_61039_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_407_reg_60839_reg[6]' (FD) to 'sext_ln708_407_reg_60839_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_315_reg_60819_reg[5]' (FD) to 'sext_ln708_315_reg_60819_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_315_reg_60819_reg[6]' (FD) to 'sext_ln708_315_reg_60819_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_447_reg_60864_reg[7]' (FD) to 'sext_ln708_447_reg_60864_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_592_reg_60964_reg[6]' (FD) to 'sext_ln708_592_reg_60964_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_732_reg_60984_reg[7]' (FD) to 'sext_ln708_732_reg_60984_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_586_reg_60954_reg[6]' (FD) to 'sext_ln708_586_reg_60954_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_311_reg_60814_reg[3]' (FD) to 'sext_ln708_311_reg_60814_reg[4]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_796_reg_60999_reg[6]' (FD) to 'sext_ln708_796_reg_60999_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_476_reg_60879_reg[6]' (FD) to 'sext_ln708_476_reg_60879_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_305_reg_60809_reg[5]' (FD) to 'sext_ln708_305_reg_60809_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_305_reg_60809_reg[6]' (FD) to 'sext_ln708_305_reg_60809_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_457_reg_60869_reg[6]' (FD) to 'sext_ln708_457_reg_60869_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_599_reg_60969_reg[6]' (FD) to 'sext_ln708_599_reg_60969_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_238_reg_60784_reg[6]' (FD) to 'sext_ln708_238_reg_60784_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_588_reg_60959_reg[3]' (FD) to 'sext_ln708_588_reg_60959_reg[4]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_512_reg_60899_reg[6]' (FD) to 'sext_ln708_512_reg_60899_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_559_reg_60929_reg[7]' (FD) to 'sext_ln708_559_reg_60929_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_433_reg_60849_reg[7]' (FD) to 'sext_ln708_433_reg_60849_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_558_reg_60924_reg[7]' (FD) to 'sext_ln708_558_reg_60924_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_473_reg_60874_reg[7]' (FD) to 'sext_ln708_473_reg_60874_reg[3]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_473_reg_60874_reg[5]' (FD) to 'sext_ln708_473_reg_60874_reg[3]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_473_reg_60874_reg[3]' (FD) to 'sext_ln708_473_reg_60874_reg[4]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_473_reg_60874_reg[6]' (FD) to 'sext_ln708_473_reg_60874_reg[4]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_952_reg_61044_reg[7]' (FD) to 'sext_ln708_952_reg_61044_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_952_reg_61044_reg[6]' (FD) to 'sext_ln708_952_reg_61044_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_241_reg_60789_reg[6]' (FD) to 'sext_ln708_241_reg_60789_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_581_reg_60944_reg[6]' (FD) to 'sext_ln708_581_reg_60944_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_244_reg_60794_reg[3]' (FD) to 'sext_ln708_244_reg_60794_reg[4]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_244_reg_60794_reg[4]' (FD) to 'sext_ln708_244_reg_60794_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_244_reg_60794_reg[5]' (FD) to 'sext_ln708_244_reg_60794_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_244_reg_60794_reg[6]' (FD) to 'sext_ln708_244_reg_60794_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_527_reg_60904_reg[3]' (FD) to 'sext_ln708_527_reg_60904_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_527_reg_60904_reg[4]' (FD) to 'sext_ln708_527_reg_60904_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_527_reg_60904_reg[5]' (FD) to 'sext_ln708_527_reg_60904_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_527_reg_60904_reg[6]' (FD) to 'sext_ln708_527_reg_60904_reg[7]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_580_reg_60939_reg[7]' (FD) to 'sext_ln708_580_reg_60939_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_580_reg_60939_reg[5]' (FD) to 'sext_ln708_580_reg_60939_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_442_reg_60859_reg[5]' (FD) to 'sext_ln708_442_reg_60859_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_849_reg_61014_reg[7]' (FD) to 'sext_ln708_849_reg_61014_reg[5]'
+INFO: [Synth 8-3886] merging instance 'sext_ln708_849_reg_61014_reg[6]' (FD) to 'sext_ln708_849_reg_61014_reg[5]'
+INFO: [Synth 8-3886] merging instance 'add_ln703_654_reg_61224_reg[4]' (FD) to 'add_ln703_654_reg_61224_reg[5]'
+INFO: [Synth 8-3886] merging instance 'add_ln703_1522_reg_62024_reg[5]' (FD) to 'add_ln703_1522_reg_62024_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln205_1512_reg_28012_reg[4]' (FDE) to 'sext_ln205_1512_reg_28012_reg[5]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1956_reg_26515_reg[0]' (FDE) to 'mult_V_1928_reg_26509_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1956_reg_26515_reg[1]' (FDE) to 'mult_V_1928_reg_26509_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1956_reg_26515_reg[2]' (FDE) to 'mult_V_1928_reg_26509_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1956_reg_26515_reg[3]' (FDE) to 'mult_V_1928_reg_26509_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_628_reg_26148_reg[0]' (FDE) to 'mult_V_608_reg_26142_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_628_reg_26148_reg[1]' (FDE) to 'mult_V_603_reg_26136_reg[0]'
+INFO: [Synth 8-3886] merging instance 'mult_V_628_reg_26148_reg[2]' (FDE) to 'mult_V_603_reg_26136_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_628_reg_26148_reg[3]' (FDE) to 'mult_V_603_reg_26136_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2402_reg_26638_reg[0]' (FDE) to 'mult_V_2400_reg_26632_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2402_reg_26638_reg[1]' (FDE) to 'mult_V_2400_reg_26632_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2402_reg_26638_reg[2]' (FDE) to 'mult_V_2400_reg_26632_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1321_reg_26344_reg[0]' (FDE) to 'mult_V_1325_reg_26350_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1321_reg_26344_reg[1]' (FDE) to 'mult_V_1320_reg_26338_reg[0]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1321_reg_26344_reg[2]' (FDE) to 'mult_V_1320_reg_26338_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1321_reg_26344_reg[3]' (FDE) to 'mult_V_1320_reg_26338_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_724_reg_26181_reg[0]' (FDE) to 'mult_V_742_reg_26187_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_724_reg_26181_reg[1]' (FDE) to 'mult_V_742_reg_26187_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2524_reg_26665_reg[0]' (FDE) to 'x_in_load_21_reg_26650_reg[5]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1927_reg_26503_reg[0]' (FDE) to 'mult_V_1928_reg_26509_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2524_reg_26665_reg[1]' (FDE) to 'x_in_load_21_reg_26650_reg[6]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1927_reg_26503_reg[1]' (FDE) to 'mult_V_1928_reg_26509_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2524_reg_26665_reg[2]' (FDE) to 'x_in_load_21_reg_26650_reg[7]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1927_reg_26503_reg[2]' (FDE) to 'mult_V_1928_reg_26509_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_724_reg_26181_reg[2]' (FDE) to 'mult_V_742_reg_26187_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1449_reg_26376_reg[0]' (FDE) to 'x_in_load_12_reg_26366_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1449_reg_26376_reg[1]' (FDE) to 'mult_V_1471_reg_26388_reg[0]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1449_reg_26376_reg[2]' (FDE) to 'mult_V_1471_reg_26388_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1449_reg_26376_reg[3]' (FDE) to 'mult_V_1471_reg_26388_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2317_reg_26607_reg[0]' (FDE) to 'mult_V_2284_reg_26601_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2317_reg_26607_reg[1]' (FDE) to 'mult_V_2284_reg_26601_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2317_reg_26607_reg[2]' (FDE) to 'mult_V_2284_reg_26601_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_970_reg_26254_reg[0]' (FDE) to 'mult_V_966_reg_26248_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_970_reg_26254_reg[1]' (FDE) to 'mult_V_966_reg_26248_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_970_reg_26254_reg[2]' (FDE) to 'mult_V_966_reg_26248_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1083_reg_26276_reg[0]' (FDE) to 'mult_V_1094_reg_26282_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1083_reg_26276_reg[1]' (FDE) to 'mult_V_1094_reg_26282_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2172_reg_26579_reg[1]' (FDE) to 'mult_V_2162_reg_26573_reg[0]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1083_reg_26276_reg[2]' (FDE) to 'mult_V_1094_reg_26282_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2172_reg_26579_reg[2]' (FDE) to 'mult_V_2162_reg_26573_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2172_reg_26579_reg[3]' (FDE) to 'mult_V_2162_reg_26573_reg[2]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2172_reg_26579_reg[4]' (FDE) to 'mult_V_2162_reg_26573_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1083_reg_26276_reg[3]' (FDE) to 'mult_V_1094_reg_26282_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1325_reg_26350_reg[2]' (FDE) to 'mult_V_1320_reg_26338_reg[0]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1325_reg_26350_reg[3]' (FDE) to 'mult_V_1320_reg_26338_reg[1]'
+INFO: [Synth 8-3886] merging instance 'mult_V_1325_reg_26350_reg[4]' (FDE) to 'mult_V_1320_reg_26338_reg[2]'
+INFO: [Synth 8-3886] merging instance 'x_in_load_12_reg_26366_reg[5]' (FDE) to 'mult_V_1471_reg_26388_reg[0]'
+INFO: [Synth 8-3886] merging instance 'x_in_load_12_reg_26366_reg[6]' (FDE) to 'mult_V_1471_reg_26388_reg[1]'
+INFO: [Synth 8-3886] merging instance 'x_in_load_12_reg_26366_reg[7]' (FDE) to 'mult_V_1471_reg_26388_reg[2]'
+INFO: [Synth 8-3886] merging instance 'sext_ln205_1510_reg_27997_reg[5]' (FDE) to 'sext_ln205_1510_reg_27997_reg[6]'
+INFO: [Synth 8-3886] merging instance 'sext_ln205_623_reg_27971_reg[5]' (FDE) to 'sext_ln205_623_reg_27971_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2400_reg_26632_reg[0]' (FDE) to 'x_in_load_20_reg_26622_reg[3]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2400_reg_26632_reg[1]' (FDE) to 'x_in_load_20_reg_26622_reg[4]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2400_reg_26632_reg[2]' (FDE) to 'x_in_load_20_reg_26622_reg[5]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2400_reg_26632_reg[3]' (FDE) to 'x_in_load_20_reg_26622_reg[6]'
+INFO: [Synth 8-3886] merging instance 'mult_V_2400_reg_26632_reg[4]' (FDE) to 'x_in_load_20_reg_26622_reg[7]'
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\sext_ln1118_907_reg_26799_reg[1] )
+INFO: [Common 17-14] Message 'Synth 8-3886' appears 100 times and further instances of the messages will be disabled. Use the Tcl command set_msg_config to change the current settings.
+WARNING: [Synth 8-7129] Port ap_rst in module myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s is either unconnected or has no load
+INFO: [Synth 8-3333] propagating constant 1 across sequential element (\grp_sigmoid_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_sigmoid_config14_s_fu_392/ap_CS_fsm_reg[0] )
+INFO: [Synth 8-3333] propagating constant 0 across sequential element (\layer5_out_V_0_reg_2766_reg[7] )
+WARNING: [Synth 8-7129] Port ap_rst in module myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s is either unconnected or has no load
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:02:20 ; elapsed = 00:03:16 . Memory (MB): peak = 3525.668 ; gain = 1162.145 ; free physical = 73048 ; free virtual = 111723
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:02:27 ; elapsed = 00:03:24 . Memory (MB): peak = 3527.684 ; gain = 1164.160 ; free physical = 72976 ; free virtual = 111706
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance i_1/q0_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q0_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q2_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q2_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q4_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q4_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q6_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q6_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q8_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q8_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q10_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q10_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q12_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q12_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q14_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q14_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q16_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q16_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q18_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q18_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q20_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q20_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q22_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q22_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q24_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q24_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q26_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q26_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q28_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q28_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q30_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance i_1/q30_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:02:34 ; elapsed = 00:03:32 . Memory (MB): peak = 3547.617 ; gain = 1184.094 ; free physical = 72921 ; free virtual = 111658
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+INFO: [Synth 8-7052] The timing for the instance q0_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q0_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q2_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q2_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q4_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q4_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q6_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q6_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q8_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q8_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q10_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q10_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q12_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q12_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q14_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q14_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q16_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q16_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q18_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q18_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q20_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q20_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q22_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q22_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q24_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q24_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q26_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q26_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q28_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q28_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q30_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+INFO: [Synth 8-7052] The timing for the instance q30_reg (implemented as a Block RAM) might be sub-optimal as no optional output register could be merged into the ram block. Providing additional output register may help in improving timing.
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:02:44 ; elapsed = 00:03:43 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72834 ; free virtual = 111634
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:02:44 ; elapsed = 00:03:43 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72833 ; free virtual = 111633
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:02:47 ; elapsed = 00:03:46 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72827 ; free virtual = 111626
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:02:47 ; elapsed = 00:03:46 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72827 ; free virtual = 111627
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:02:48 ; elapsed = 00:03:47 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72826 ; free virtual = 111625
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:02:49 ; elapsed = 00:03:48 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72826 ; free virtual = 111626
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+---------+------+
+|      |Cell     |Count |
++------+---------+------+
+|1     |BUFG     |     1|
+|2     |CARRY8   |  4568|
+|3     |LUT1     |  4839|
+|4     |LUT2     | 13687|
+|5     |LUT3     | 15137|
+|6     |LUT4     |  9981|
+|7     |LUT5     | 13595|
+|8     |LUT6     | 14871|
+|9     |RAMB18E2 |    16|
+|10    |FDRE     | 12022|
+|11    |FDSE     |     3|
+|12    |IBUF     |    19|
+|13    |OBUF     |    41|
++------+---------+------+
+
+Report Instance Areas: 
++------+----------------------------------------------------------------------------+-------------------------------------------------------------------------+------+
+|      |Instance                                                                    |Module                                                                   |Cells |
++------+----------------------------------------------------------------------------+-------------------------------------------------------------------------+------+
+|1     |top                                                                         |                                                                         | 88780|
+|2     |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s_fu_210 |myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config12_s |  5641|
+|3     |    mul_8s_5ns_13_1_0_U349                                                  |myproject_mul_8s_5ns_13_1_0_76                                           |    31|
+|4     |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_113                             |    31|
+|5     |    mul_8s_5ns_13_1_0_U350                                                  |myproject_mul_8s_5ns_13_1_0_77                                           |    61|
+|6     |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_112                             |    61|
+|7     |    mul_8s_5ns_13_1_0_U352                                                  |myproject_mul_8s_5ns_13_1_0_78                                           |    32|
+|8     |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_111                             |    32|
+|9     |    mul_8s_5ns_13_1_0_U354                                                  |myproject_mul_8s_5ns_13_1_0_79                                           |    32|
+|10    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_110                             |    32|
+|11    |    mul_8s_5ns_13_1_0_U359                                                  |myproject_mul_8s_5ns_13_1_0_80                                           |    48|
+|12    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_109                             |    48|
+|13    |    mul_8s_5ns_13_1_0_U362                                                  |myproject_mul_8s_5ns_13_1_0_81                                           |    39|
+|14    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_108                             |    39|
+|15    |    mul_8s_5ns_13_1_0_U364                                                  |myproject_mul_8s_5ns_13_1_0_82                                           |    34|
+|16    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_107                             |    34|
+|17    |    mul_8s_5ns_13_1_0_U366                                                  |myproject_mul_8s_5ns_13_1_0_83                                           |    31|
+|18    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_106                             |    31|
+|19    |    mul_8s_5s_13_1_0_U351                                                   |myproject_mul_8s_5s_13_1_0_84                                            |    45|
+|20    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_105                              |    45|
+|21    |    mul_8s_5s_13_1_0_U353                                                   |myproject_mul_8s_5s_13_1_0_85                                            |    93|
+|22    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_104                              |    93|
+|23    |    mul_8s_5s_13_1_0_U355                                                   |myproject_mul_8s_5s_13_1_0_86                                            |    32|
+|24    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_103                              |    32|
+|25    |    mul_8s_5s_13_1_0_U356                                                   |myproject_mul_8s_5s_13_1_0_87                                            |    32|
+|26    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_102                              |    32|
+|27    |    mul_8s_5s_13_1_0_U357                                                   |myproject_mul_8s_5s_13_1_0_88                                            |    85|
+|28    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_101                              |    85|
+|29    |    mul_8s_5s_13_1_0_U358                                                   |myproject_mul_8s_5s_13_1_0_89                                            |    32|
+|30    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_100                              |    32|
+|31    |    mul_8s_5s_13_1_0_U360                                                   |myproject_mul_8s_5s_13_1_0_90                                            |    56|
+|32    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_99                               |    56|
+|33    |    mul_8s_5s_13_1_0_U361                                                   |myproject_mul_8s_5s_13_1_0_91                                            |    48|
+|34    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_98                               |    48|
+|35    |    mul_8s_5s_13_1_0_U363                                                   |myproject_mul_8s_5s_13_1_0_92                                            |    72|
+|36    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_97                               |    72|
+|37    |    mul_8s_5s_13_1_0_U365                                                   |myproject_mul_8s_5s_13_1_0_93                                            |    39|
+|38    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_96                               |    39|
+|39    |    mul_8s_5s_13_1_0_U367                                                   |myproject_mul_8s_5s_13_1_0_94                                            |    93|
+|40    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_95                               |    93|
+|41    |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s_fu_230 |myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config15_s |  1767|
+|42    |    mul_8s_5ns_13_1_0_U418                                                  |myproject_mul_8s_5ns_13_1_0_46                                           |    15|
+|43    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_75                              |    15|
+|44    |    mul_8s_5ns_13_1_0_U419                                                  |myproject_mul_8s_5ns_13_1_0_47                                           |    25|
+|45    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_74                              |    25|
+|46    |    mul_8s_5ns_13_1_0_U424                                                  |myproject_mul_8s_5ns_13_1_0_48                                           |    23|
+|47    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_73                              |    23|
+|48    |    mul_8s_5ns_13_1_0_U425                                                  |myproject_mul_8s_5ns_13_1_0_49                                           |    15|
+|49    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_72                              |    15|
+|50    |    mul_8s_5s_13_1_0_U417                                                   |myproject_mul_8s_5s_13_1_0_50                                            |    19|
+|51    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_71                               |    19|
+|52    |    mul_8s_5s_13_1_0_U420                                                   |myproject_mul_8s_5s_13_1_0_51                                            |    40|
+|53    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_70                               |    40|
+|54    |    mul_8s_5s_13_1_0_U421                                                   |myproject_mul_8s_5s_13_1_0_52                                            |    18|
+|55    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_69                               |    18|
+|56    |    mul_8s_5s_13_1_0_U422                                                   |myproject_mul_8s_5s_13_1_0_53                                            |    18|
+|57    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_68                               |    18|
+|58    |    mul_8s_5s_13_1_0_U423                                                   |myproject_mul_8s_5s_13_1_0_54                                            |    28|
+|59    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_67                               |    28|
+|60    |    mul_8s_5s_13_1_0_U426                                                   |myproject_mul_8s_5s_13_1_0_55                                            |    14|
+|61    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_66                               |    14|
+|62    |    mul_8s_5s_13_1_0_U427                                                   |myproject_mul_8s_5s_13_1_0_56                                            |    18|
+|63    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_65                               |    18|
+|64    |    mul_8s_5s_13_1_0_U428                                                   |myproject_mul_8s_5s_13_1_0_57                                            |    11|
+|65    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_64                               |    11|
+|66    |    mul_8s_5s_13_1_0_U429                                                   |myproject_mul_8s_5s_13_1_0_58                                            |    26|
+|67    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_63                               |    26|
+|68    |    mul_8s_5s_13_1_0_U430                                                   |myproject_mul_8s_5s_13_1_0_59                                            |    16|
+|69    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_62                               |    16|
+|70    |    mul_8s_5s_13_1_0_U431                                                   |myproject_mul_8s_5s_13_1_0_60                                            |    27|
+|71    |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_61                               |    27|
+|72    |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s_fu_168  |myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config3_s  | 26264|
+|73    |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s_fu_44   |myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config6_s  | 30280|
+|74    |  grp_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s_fu_174  |myproject_dense_latency_ap_fixed_8_3_5_3_0_ap_fixed_8_3_5_3_0_config9_s  |  5407|
+|75    |    mul_8s_5ns_13_1_0_U274                                                  |myproject_mul_8s_5ns_13_1_0                                              |    32|
+|76    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_45                              |    32|
+|77    |    mul_8s_5ns_13_1_0_U277                                                  |myproject_mul_8s_5ns_13_1_0_0                                            |    42|
+|78    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_44                              |    42|
+|79    |    mul_8s_5ns_13_1_0_U278                                                  |myproject_mul_8s_5ns_13_1_0_1                                            |    40|
+|80    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_43                              |    40|
+|81    |    mul_8s_5ns_13_1_0_U281                                                  |myproject_mul_8s_5ns_13_1_0_2                                            |    54|
+|82    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_42                              |    54|
+|83    |    mul_8s_5ns_13_1_0_U282                                                  |myproject_mul_8s_5ns_13_1_0_3                                            |    18|
+|84    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_41                              |    18|
+|85    |    mul_8s_5ns_13_1_0_U283                                                  |myproject_mul_8s_5ns_13_1_0_4                                            |    38|
+|86    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_40                              |    38|
+|87    |    mul_8s_5ns_13_1_0_U284                                                  |myproject_mul_8s_5ns_13_1_0_5                                            |    73|
+|88    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_39                              |    73|
+|89    |    mul_8s_5ns_13_1_0_U287                                                  |myproject_mul_8s_5ns_13_1_0_6                                            |    38|
+|90    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_38                              |    38|
+|91    |    mul_8s_5ns_13_1_0_U289                                                  |myproject_mul_8s_5ns_13_1_0_7                                            |    22|
+|92    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_37                              |    22|
+|93    |    mul_8s_5ns_13_1_0_U295                                                  |myproject_mul_8s_5ns_13_1_0_8                                            |    26|
+|94    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_36                              |    26|
+|95    |    mul_8s_5ns_13_1_0_U297                                                  |myproject_mul_8s_5ns_13_1_0_9                                            |    52|
+|96    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0_35                              |    52|
+|97    |    mul_8s_5ns_13_1_0_U298                                                  |myproject_mul_8s_5ns_13_1_0_10                                           |    32|
+|98    |      myproject_mul_8s_5ns_13_1_0_Multiplier_0_U                            |myproject_mul_8s_5ns_13_1_0_Multiplier_0                                 |    32|
+|99    |    mul_8s_5s_13_1_0_U275                                                   |myproject_mul_8s_5s_13_1_0                                               |    57|
+|100   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_34                               |    57|
+|101   |    mul_8s_5s_13_1_0_U276                                                   |myproject_mul_8s_5s_13_1_0_11                                            |    23|
+|102   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_33                               |    23|
+|103   |    mul_8s_5s_13_1_0_U279                                                   |myproject_mul_8s_5s_13_1_0_12                                            |    80|
+|104   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_32                               |    80|
+|105   |    mul_8s_5s_13_1_0_U280                                                   |myproject_mul_8s_5s_13_1_0_13                                            |    32|
+|106   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_31                               |    32|
+|107   |    mul_8s_5s_13_1_0_U285                                                   |myproject_mul_8s_5s_13_1_0_14                                            |    33|
+|108   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_30                               |    33|
+|109   |    mul_8s_5s_13_1_0_U286                                                   |myproject_mul_8s_5s_13_1_0_15                                            |    34|
+|110   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_29                               |    34|
+|111   |    mul_8s_5s_13_1_0_U288                                                   |myproject_mul_8s_5s_13_1_0_16                                            |    32|
+|112   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_28                               |    32|
+|113   |    mul_8s_5s_13_1_0_U290                                                   |myproject_mul_8s_5s_13_1_0_17                                            |    37|
+|114   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_27                               |    37|
+|115   |    mul_8s_5s_13_1_0_U291                                                   |myproject_mul_8s_5s_13_1_0_18                                            |    32|
+|116   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_26                               |    32|
+|117   |    mul_8s_5s_13_1_0_U292                                                   |myproject_mul_8s_5s_13_1_0_19                                            |    29|
+|118   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_25                               |    29|
+|119   |    mul_8s_5s_13_1_0_U293                                                   |myproject_mul_8s_5s_13_1_0_20                                            |    37|
+|120   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_24                               |    37|
+|121   |    mul_8s_5s_13_1_0_U294                                                   |myproject_mul_8s_5s_13_1_0_21                                            |    61|
+|122   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1_23                               |    61|
+|123   |    mul_8s_5s_13_1_0_U296                                                   |myproject_mul_8s_5s_13_1_0_22                                            |    12|
+|124   |      myproject_mul_8s_5s_13_1_0_Multiplier_1_U                             |myproject_mul_8s_5s_13_1_0_Multiplier_1                                  |    12|
++------+----------------------------------------------------------------------------+-------------------------------------------------------------------------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:02:49 ; elapsed = 00:03:48 . Memory (MB): peak = 3570.336 ; gain = 1206.812 ; free physical = 72826 ; free virtual = 111626
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 170 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:02:53 ; elapsed = 00:03:49 . Memory (MB): peak = 3574.246 ; gain = 1210.723 ; free physical = 80333 ; free virtual = 119132
+Synthesis Optimization Complete : Time (s): cpu = 00:02:53 ; elapsed = 00:03:49 . Memory (MB): peak = 3574.246 ; gain = 1210.723 ; free physical = 80342 ; free virtual = 119132
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00.67 ; elapsed = 00:00:00.67 . Memory (MB): peak = 3585.570 ; gain = 0.000 ; free physical = 80270 ; free virtual = 119060
+INFO: [Netlist 29-17] Analyzing 4588 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q0_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q10_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q12_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q14_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q16_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q18_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q20_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q22_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q24_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q26_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q28_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q2_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q30_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q4_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q6_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+INFO: [Opt 31-422] The CLOCK_DOMAINS attribute on the BRAM cell q8_reg has been changed from INDEPENDENT to COMMON to match the clocking topology used for the BRAM.
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 3767.742 ; gain = 0.000 ; free physical = 80138 ; free virtual = 118928
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 20 instances were transformed.
+  BUFG => BUFGCE: 1 instance 
+  IBUF => IBUF (IBUFCTRL, INBUF): 19 instances
+
+INFO: [Common 17-83] Releasing license: Synthesis
+251 Infos, 102 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:03:11 ; elapsed = 00:04:08 . Memory (MB): peak = 3767.742 ; gain = 1418.438 ; free physical = 80252 ; free virtual = 119041
+# opt_design -retarget -propconst -sweep -bram_power_opt -shift_register_opt
+Command: opt_design -retarget -propconst -sweep -bram_power_opt -shift_register_opt
+Attempting to get a license for feature 'Implementation' and/or device 'xcvu13p'
+INFO: [Common 17-349] Got license for feature 'Implementation' and/or device 'xcvu13p'
+Running DRC as a precondition to command opt_design
+
+Starting DRC Task
+INFO: [DRC 23-27] Running DRC with 8 threads
+INFO: [Project 1-461] DRC finished with 0 Errors
+INFO: [Project 1-462] Please refer to the DRC report (report_drc) for more information.
+
+Time (s): cpu = 00:00:04 ; elapsed = 00:00:02 . Memory (MB): peak = 3834.742 ; gain = 67.000 ; free physical = 80255 ; free virtual = 119045
+
+Starting Cache Timing Information Task
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+Ending Cache Timing Information Task | Checksum: 116fb68b0
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 3920.555 ; gain = 85.812 ; free physical = 80064 ; free virtual = 118854
+
+Starting Logic Optimization Task
+
+Phase 1 Retarget
+INFO: [Opt 31-138] Pushed 3 inverter(s) to 7 load pin(s).
+INFO: [Opt 31-49] Retargeted 0 cell(s).
+Phase 1 Retarget | Checksum: 37d1a68f
+
+Time (s): cpu = 00:00:08 ; elapsed = 00:00:05 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80014 ; free virtual = 118804
+INFO: [Opt 31-389] Phase Retarget created 6 cells and removed 221 cells
+
+Phase 2 Constant propagation
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Phase 2 Constant propagation | Checksum: 114b6ba46
+
+Time (s): cpu = 00:00:09 ; elapsed = 00:00:07 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80014 ; free virtual = 118804
+INFO: [Opt 31-389] Phase Constant propagation created 21 cells and removed 30 cells
+
+Phase 3 Sweep
+Phase 3 Sweep | Checksum: 42985639
+
+Time (s): cpu = 00:00:11 ; elapsed = 00:00:08 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80009 ; free virtual = 118799
+INFO: [Opt 31-389] Phase Sweep created 0 cells and removed 0 cells
+
+Phase 4 Shift Register Optimization
+INFO: [Opt 31-1064] SRL Remap converted 0 SRLs to 0 registers and converted 0 registers of register chains to 0 SRLs
+Phase 4 Shift Register Optimization | Checksum: 42985639
+
+Time (s): cpu = 00:00:12 ; elapsed = 00:00:09 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80008 ; free virtual = 118798
+INFO: [Opt 31-389] Phase Shift Register Optimization created 0 cells and removed 0 cells
+
+Phase 5 Post Processing Netlist
+Phase 5 Post Processing Netlist | Checksum: 42985639
+
+Time (s): cpu = 00:00:13 ; elapsed = 00:00:10 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80016 ; free virtual = 118806
+INFO: [Opt 31-389] Phase Post Processing Netlist created 0 cells and removed 0 cells
+Opt_design Change Summary
+=========================
+
+
+-------------------------------------------------------------------------------------------------------------------------
+|  Phase                        |  #Cells created  |  #Cells Removed  |  #Constrained objects preventing optimizations  |
+-------------------------------------------------------------------------------------------------------------------------
+|  Retarget                     |               6  |             221  |                                              0  |
+|  Constant propagation         |              21  |              30  |                                              0  |
+|  Sweep                        |               0  |               0  |                                              0  |
+|  Shift Register Optimization  |               0  |               0  |                                              0  |
+|  Post Processing Netlist      |               0  |               0  |                                              0  |
+-------------------------------------------------------------------------------------------------------------------------
+
+
+Ending Logic Optimization Task | Checksum: 33b40400
+
+Time (s): cpu = 00:00:17 ; elapsed = 00:00:14 . Memory (MB): peak = 3980.555 ; gain = 0.000 ; free physical = 80015 ; free virtual = 118805
+
+Starting Power Optimization Task
+INFO: [Pwropt 34-132] Skipping clock gating for clocks with a period < 2.00 ns.
+INFO: [Pwropt 34-9] Applying IDT optimizations ...
+INFO: [Pwropt 34-10] Applying ODC optimizations ...
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+WARNING: [Power 33-232] No user defined clocks were found in the design! Power estimation will be inaccurate until this is corrected.
+Resolution: Please specify clocks using create_clock/create_generated_clock for sequential elements. For pure combinatorial circuits, please specify a virtual clock, otherwise the vectorless estimation might be inaccurate
+Running Vector-less Activity Propagation...
+
+Finished Running Vector-less Activity Propagation
+CRITICAL WARNING: [Power 33-333] The Vccint supply current exceeds the maximum limit of the selected package.  See the packaging and pinout user guide for limit values.
+
+
+Starting PowerOpt Patch Enables Task
+INFO: [Pwropt 34-162] WRITE_MODE attribute of 0 BRAM(s) out of a total of 16 has been updated to save power. Run report_power_opt to get a complete listing of the BRAMs updated.
+INFO: [Pwropt 34-201] Structural ODC has moved 0 WE to EN ports
+Number of BRAM Ports augmented: 0 newly gated: 0 Total Ports: 32
+Ending PowerOpt Patch Enables Task | Checksum: 33b40400
+
+Time (s): cpu = 00:00:00.44 ; elapsed = 00:00:00.45 . Memory (MB): peak = 4659.969 ; gain = 0.000 ; free physical = 79641 ; free virtual = 118462
+Ending Power Optimization Task | Checksum: 33b40400
+
+Time (s): cpu = 00:00:45 ; elapsed = 00:00:47 . Memory (MB): peak = 4659.969 ; gain = 679.414 ; free physical = 79689 ; free virtual = 118510
+
+Starting Final Cleanup Task
+Ending Final Cleanup Task | Checksum: 33b40400
+
+Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 4659.969 ; gain = 0.000 ; free physical = 79689 ; free virtual = 118510
+
+Starting Netlist Obfuscation Task
+Netlist sorting complete. Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4659.969 ; gain = 0.000 ; free physical = 79689 ; free virtual = 118510
+Ending Netlist Obfuscation Task | Checksum: 33b40400
+
+Time (s): cpu = 00:00:00.01 ; elapsed = 00:00:00.01 . Memory (MB): peak = 4659.969 ; gain = 0.000 ; free physical = 79689 ; free virtual = 118510
+INFO: [Common 17-83] Releasing license: Implementation
+21 Infos, 1 Warnings, 1 Critical Warnings and 0 Errors encountered.
+opt_design completed successfully
+opt_design: Time (s): cpu = 00:01:20 ; elapsed = 00:01:15 . Memory (MB): peak = 4659.969 ; gain = 892.227 ; free physical = 79689 ; free virtual = 118510
+# report_utilization -file vivado_synth.rpt
+INFO: [Common 17-206] Exiting Vivado at Sat Aug 30 01:55:10 2025...
